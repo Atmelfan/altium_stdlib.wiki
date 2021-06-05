@@ -222,8 +222,7 @@ Contents
 |ind|L?|*|Inductor|[./lib_passives](../tree/master/./lib_passives)|
 |inds|L?|*|Inductor|[./lib_coilcraft](../tree/master/./lib_coilcraft)|
 |inds|L?|*|Inductor|[./lib_passives](../tree/master/./lib_passives)|
-|murata3200|L?|3200|3200 Series
-Vertical Mount Toroidal Inductors|[./lib_murata](../tree/master/./lib_murata)|
+|murata3200|L?|3200|3200 Series Vertical Mount Toroidal Inductors|[./lib_murata](../tree/master/./lib_murata)|
 |pa5004.222nlt|L?|PA5004.222NLT|High Current Composite Inductor|[./lib_pulse](../tree/master/./lib_pulse)|
 |pulse_km|L?|PE-54036NL|High Current torodial Inductor|[./lib_pulse](../tree/master/./lib_pulse)|
 |pulse_km_1|L?|PE-54036NL|High Current torodial Inductor|[./lib_pulse](../tree/master/./lib_pulse)|
@@ -350,8 +349,7 @@ Vertical Mount Toroidal Inductors|[./lib_murata](../tree/master/./lib_murata)|
 |_nfet|Q?|*|N-channel MOSFET|[./lib_vishay](../tree/master/./lib_vishay)|
 |_pfet|Q?|*|P-channel MOSFET|[./lib_diodesinc](../tree/master/./lib_diodesinc)|
 |_pfet|Q?|*|P-channel MOSFET|[./lib_rohm](../tree/master/./lib_rohm)|
-|dmg1013uw|Q?|DMG1013UW|P-CHANNEL ENHANCEM
-ENT MODE MOSFET|[./lib_diodesinc](../tree/master/./lib_diodesinc)|
+|dmg1013uw|Q?|DMG1013UW|P-CHANNEL ENHANCEM ENT MODE MOSFET|[./lib_diodesinc](../tree/master/./lib_diodesinc)|
 |dmn26d0ut|Q?|DMN26D0UT|N-channel MOSFET|[./lib_diodesinc](../tree/master/./lib_diodesinc)|
 |epc2030|Q?|EPC2010|GaN Enhancement Mode Power Transistor|[./lib_epc](../tree/master/./lib_epc)|
 |irfh3702|Q?|IRFH3702|HEXFET Power MOSFET|[./lib_infineon](../tree/master/./lib_infineon)|
@@ -384,10 +382,8 @@ ENT MODE MOSFET|[./lib_diodesinc](../tree/master/./lib_diodesinc)|
 
 |id|designator|Comment|description|library|
 | :---: | :---: | :---: | :---: | :---: |
-|spsgrf-868|RF?|SPSGRF-868|Sub-GHz (868 or 915 MHz) low power programmable RF
-transceiver modules|[./lib_st](../tree/master/./lib_st)|
-|spsgrf-915|RF?|SPSGRF-915|Sub-GHz (868 or 915 MHz) low power programmable RF
-transceiver modules|[./lib_st](../tree/master/./lib_st)|
+|spsgrf-868|RF?|SPSGRF-868|Sub-GHz (868 or 915 MHz) low power programmable RF transceiver modules|[./lib_st](../tree/master/./lib_st)|
+|spsgrf-915|RF?|SPSGRF-915|Sub-GHz (868 or 915 MHz) low power programmable RF transceiver modules|[./lib_st](../tree/master/./lib_st)|
   
 
 ## RFX?
@@ -893,16 +889,12 @@ transceiver modules|[./lib_st](../tree/master/./lib_st)|
 |MC-ARM-STM32F4X9-SQ208|U?||ARM Cortex-M4 32-bit MCU+FPU, 225 DMIPS, 1024 kB Flash, 256 kB Internal RAM, 168 I/Os, 208-pin LQFP, -40 to 85 degC, Tray|[./lib_st](../tree/master/./lib_st)|
 |MC-ARM-STM32F4X9-SQ208|U?||ARM Cortex-M4 32-bit MCU+FPU, 225 DMIPS, 2048 kB Flash, 256 kB Internal RAM, 168 I/Os, 208-pin LQFP, -40 to 85 degC, Tray|[./lib_st](../tree/master/./lib_st)|
 |MC-ARM-STM32F4X9-SQ208|U?||ARM Cortex-M4 32-bit MCU+FPU, 225 DMIPS, 1024 kB Flash, 256 kB Internal RAM, 168 I/Os, 208-pin LQFP, -40 to 85 degC, Tray|[./lib_st](../tree/master/./lib_st)|
-|acs70331|U?|ACS70331|High Sensitivity, 1 MHz, GMR-Based Current Sensor IC
-in Space-Saving Low Resistance QFN package|[./lib_allegro](../tree/master/./lib_allegro)|
-|ad7150|U?|AD7150|Ultra-Low Power, 2-Channel, Capacitance
-Converter for Proximity Sensing|[./lib_analog](../tree/master/./lib_analog)|
-|ad8429brz|U?|AD8429BRZ|1 nV/vHz Low Noise
-Instrumentation Amplifier|[./lib_analog](../tree/master/./lib_analog)|
+|acs70331|U?|ACS70331|High Sensitivity, 1 MHz, GMR-Based Current Sensor IC in Space-Saving Low Resistance QFN package|[./lib_allegro](../tree/master/./lib_allegro)|
+|ad7150|U?|AD7150|Ultra-Low Power, 2-Channel, Capacitance Converter for Proximity Sensing|[./lib_analog](../tree/master/./lib_analog)|
+|ad8429brz|U?|AD8429BRZ|1 nV/vHz Low Noise Instrumentation Amplifier|[./lib_analog](../tree/master/./lib_analog)|
 |adf4158|U?|ADF4158|Direct Modulation/Waveform Generating, 6.1 GHz, Fractional-N Frequency Synthesizer|[./lib_analog](../tree/master/./lib_analog)|
 |adf4159|U?|ADF4159|Direct Modulation/Fast Waveform Generating, 13 GHz, Fractional-N Frequency Synthesizer|[./lib_analog](../tree/master/./lib_analog)|
-|adg5213|U?|ADG5213|High Voltage Latch-Up Proof,
-Quad SPST Switches|[./lib_analog](../tree/master/./lib_analog)|
+|adg5213|U?|ADG5213|High Voltage Latch-Up Proof, Quad SPST Switches|[./lib_analog](../tree/master/./lib_analog)|
 |ap22811a|U?|AP22811A|SINGLE CHANNEL POWER DISTRIBUTION LOAD SWITCH|[./lib_diodesinc](../tree/master/./lib_diodesinc)|
 |bq25703a|U?|BQ25703A|I2C Multi-Chemistry Battery Buck-Boost Charge Controller With System Power Monitor and Processor Hot Monitor|[./lib_ti](../tree/master/./lib_ti)|
 |bq2960xx|U?|BQ2960XX|BQ296xxx Overvoltage Protection for 2-Series, 3-Series, and 4-Series Cell Li-Ion Batteries with Regulated Output Supply|[./lib_ti](../tree/master/./lib_ti)|
@@ -917,15 +909,8 @@ Quad SPST Switches|[./lib_analog](../tree/master/./lib_analog)|
 |enc28j60-iml|U?|ENC28J60|Stand-Alone Ethernet Controller with SPI Interface|[./lib_microchip](../tree/master/./lib_microchip)|
 |fan3850auc16x|U?|FAN3850AUC16X|Microphone Pre-Amplifier with Digital Output|[./lib_onsemi](../tree/master/./lib_onsemi)|
 |fsusb42|U?|FSUSB42|USB Multiplexer|[./lib_onsemi](../tree/master/./lib_onsemi)|
-|ice40up5k-sg48|U?|iCE40UP5K|iCE40 UltraPlus family from Lattice Semiconductor is 
-an ultra-low power FPGA and sensor manager 
-designed for ultra
--
-low power mobile a
-pplications, such 
-as smartphones, tablets and hand-held devices.|[./lib_lattice](../tree/master/./lib_lattice)|
-|ice40up5k-wlscp30|U?|iCE40UP5K-UWG30|iCE40 UltraPlus family from Lattice Semiconductor is
-an ultra-low power FPGA and sensor manager.|[./lib_lattice](../tree/master/./lib_lattice)|
+|ice40up5k-sg48|U?|iCE40UP5K|iCE40 UltraPlus family from Lattice Semiconductor is  an ultra-low power FPGA and sensor manager  designed for ultra - low power mobile a pplications, such  as smartphones, tablets and hand-held devices.|[./lib_lattice](../tree/master/./lib_lattice)|
+|ice40up5k-wlscp30|U?|iCE40UP5K-UWG30|iCE40 UltraPlus family from Lattice Semiconductor is an ultra-low power FPGA and sensor manager.|[./lib_lattice](../tree/master/./lib_lattice)|
 |icm-20689|U?|ICM-20689|6axis acc+gyro|[./lib_invensense](../tree/master/./lib_invensense)|
 |ics-43432|U?|ICS-43432||[./lib_invensense](../tree/master/./lib_invensense)|
 |ina180a1|U?|INA180A1|Low- and High-Side Voltage Output, Current-Sense Amplifiers|[./lib_ti](../tree/master/./lib_ti)|
@@ -936,17 +921,12 @@ an ultra-low power FPGA and sensor manager.|[./lib_lattice](../tree/master/./lib
 |ina3221|U?|INA3221|Triple-Channel, High-Side Measurement. Shunt and Bus Voltage Monitor with I 2 C- and SMBUS-Compatible Interface|[./lib_ti](../tree/master/./lib_ti)|
 |inmp621|U?|INMP621|Wide Dynamic Range Microphone with PDM Digital Output|[./lib_invensense](../tree/master/./lib_invensense)|
 |lm5050-1|U?|LM505-1|High-Side OR-ing FET Controller|[./lib_ti](../tree/master/./lib_ti)|
-|lm5069|U?|LM5069|Positive High-Voltage Hot Swap and In-Rush Current Controller
-With Power Limiting|[./lib_ti](../tree/master/./lib_ti)|
+|lm5069|U?|LM5069|Positive High-Voltage Hot Swap and In-Rush Current Controller With Power Limiting|[./lib_ti](../tree/master/./lib_ti)|
 |lmg1205|U?|LMG1205|80-V, 1.2-A to 5-A, Half Bridge GaN Driver with Integrated Bootstrap Diode|[./lib_ti](../tree/master/./lib_ti)|
 |lsm6dsmtr|U?|LSM6DSMTR|6DOF IMU acc+gyro|[./lib_st](../tree/master/./lib_st)|
-|lt6018|U?|LT6018|33V, Ultralow Noise,
-Precision Op Amp|[./lib_lineartech](../tree/master/./lib_lineartech)|
-|ltc2850|U?|LTC2850|3.3V 20Mbps RS485/RS422
-Transceivers|[./lib_lineartech](../tree/master/./lib_lineartech)|
-|ltc3265|U?|LTC3265|Low Noise Dual Supply
-with Boost and Inverting
-Charge Pumps|[./lib_lineartech](../tree/master/./lib_lineartech)|
+|lt6018|U?|LT6018|33V, Ultralow Noise, Precision Op Amp|[./lib_lineartech](../tree/master/./lib_lineartech)|
+|ltc2850|U?|LTC2850|3.3V 20Mbps RS485/RS422 Transceivers|[./lib_lineartech](../tree/master/./lib_lineartech)|
+|ltc3265|U?|LTC3265|Low Noise Dual Supply with Boost and Inverting Charge Pumps|[./lib_lineartech](../tree/master/./lib_lineartech)|
 |ltc4370xms|U?|LTC4370xMS|Two-Supply Diode-OR Current Balancing Controller|[./lib_analog](../tree/master/./lib_analog)|
 |ltc4421xuhe|U?|LTC4421xUHE|High Power Prioritized PowerPath Controller|[./lib_analog](../tree/master/./lib_analog)|
 |ltc7800|U?|LTC7800|Low IQ, 60V, High Frequency Synchronous Step-Down Controller|[./lib_lineartech](../tree/master/./lib_lineartech)|
@@ -964,8 +944,7 @@ Charge Pumps|[./lib_lineartech](../tree/master/./lib_lineartech)|
 |ssm6l61nulf|U?|SSM6L61NU,LF|2 MOSFET in one package. 1 NMOS and one PMOS.|[./lib_toshiba](../tree/master/./lib_toshiba)|
 |stm32f723iek6|U?|stm32f723iek6||[./lib_st](../tree/master/./lib_st)|
 |stm32l011f4u|U?|STM32L011F4||[./lib_st](../tree/master/./lib_st)|
-|stm32l082kbu6|U?|STM32L082KBU6|Ultra-low-power 32-bit MCU Arm-based Cortex-M0+, up to 192KB
-Flash, 20KB SRAM, 6KB EEPROM, USB, ADC, DACs, AES|[./lib_st](../tree/master/./lib_st)|
+|stm32l082kbu6|U?|STM32L082KBU6|Ultra-low-power 32-bit MCU Arm-based Cortex-M0+, up to 192KB Flash, 20KB SRAM, 6KB EEPROM, USB, ADC, DACs, AES|[./lib_st](../tree/master/./lib_st)|
 |stusb4500qtr|U?|STUSB4500|Standalone USB PD sink controller with short-to-VBUS protections|[./lib_st](../tree/master/./lib_st)|
 |tca9543a|U?|TCA9543A|Low Voltage 2-Channel I2C Bus Switch With Interrupt Logic And Reset|[./lib_ti](../tree/master/./lib_ti)|
 |tle493d-w2b6|U?|TLE493-W2B6|Low Power 3D Hall Sensor with I2C Interface and Wake Up Function|[./lib_infineon](../tree/master/./lib_infineon)|
@@ -1024,8 +1003,7 @@ Flash, 20KB SRAM, 6KB EEPROM, USB, ADC, DACs, AES|[./lib_st](../tree/master/./li
 
 |id|designator|Comment|description|library|
 | :---: | :---: | :---: | :---: | :---: |
-|acs70331|U?|ACS70331|High Sensitivity, 1 MHz, GMR-Based Current Sensor IC
-in Space-Saving Low Resistance QFN package|[./lib_allegro](../tree/master/./lib_allegro)|
+|acs70331|U?|ACS70331|High Sensitivity, 1 MHz, GMR-Based Current Sensor IC in Space-Saving Low Resistance QFN package|[./lib_allegro](../tree/master/./lib_allegro)|
   
 
 ## ./lib_alps
@@ -1065,14 +1043,11 @@ in Space-Saving Low Resistance QFN package|[./lib_allegro](../tree/master/./lib_
 
 |id|designator|Comment|description|library|
 | :---: | :---: | :---: | :---: | :---: |
-|ad7150|U?|AD7150|Ultra-Low Power, 2-Channel, Capacitance
-Converter for Proximity Sensing|[./lib_analog](../tree/master/./lib_analog)|
-|ad8429brz|U?|AD8429BRZ|1 nV/vHz Low Noise
-Instrumentation Amplifier|[./lib_analog](../tree/master/./lib_analog)|
+|ad7150|U?|AD7150|Ultra-Low Power, 2-Channel, Capacitance Converter for Proximity Sensing|[./lib_analog](../tree/master/./lib_analog)|
+|ad8429brz|U?|AD8429BRZ|1 nV/vHz Low Noise Instrumentation Amplifier|[./lib_analog](../tree/master/./lib_analog)|
 |adf4158|U?|ADF4158|Direct Modulation/Waveform Generating, 6.1 GHz, Fractional-N Frequency Synthesizer|[./lib_analog](../tree/master/./lib_analog)|
 |adf4159|U?|ADF4159|Direct Modulation/Fast Waveform Generating, 13 GHz, Fractional-N Frequency Synthesizer|[./lib_analog](../tree/master/./lib_analog)|
-|adg5213|U?|ADG5213|High Voltage Latch-Up Proof,
-Quad SPST Switches|[./lib_analog](../tree/master/./lib_analog)|
+|adg5213|U?|ADG5213|High Voltage Latch-Up Proof, Quad SPST Switches|[./lib_analog](../tree/master/./lib_analog)|
 |ltc4370xms|U?|LTC4370xMS|Two-Supply Diode-OR Current Balancing Controller|[./lib_analog](../tree/master/./lib_analog)|
 |ltc4421xuhe|U?|LTC4421xUHE|High Power Prioritized PowerPath Controller|[./lib_analog](../tree/master/./lib_analog)|
   
@@ -1150,8 +1125,7 @@ Quad SPST Switches|[./lib_analog](../tree/master/./lib_analog)|
 |_pfet|Q?|*|P-channel MOSFET|[./lib_diodesinc](../tree/master/./lib_diodesinc)|
 |ap22811a|U?|AP22811A|SINGLE CHANNEL POWER DISTRIBUTION LOAD SWITCH|[./lib_diodesinc](../tree/master/./lib_diodesinc)|
 |diode|D?|DFLS2100|2.0A HIGH VOLTAGE SCHOTTKY BARRIER RECTIFIER|[./lib_diodesinc](../tree/master/./lib_diodesinc)|
-|dmg1013uw|Q?|DMG1013UW|P-CHANNEL ENHANCEM
-ENT MODE MOSFET|[./lib_diodesinc](../tree/master/./lib_diodesinc)|
+|dmg1013uw|Q?|DMG1013UW|P-CHANNEL ENHANCEM ENT MODE MOSFET|[./lib_diodesinc](../tree/master/./lib_diodesinc)|
 |dmn26d0ut|Q?|DMN26D0UT|N-channel MOSFET|[./lib_diodesinc](../tree/master/./lib_diodesinc)|
   
 
@@ -1305,15 +1279,8 @@ ENT MODE MOSFET|[./lib_diodesinc](../tree/master/./lib_diodesinc)|
 
 |id|designator|Comment|description|library|
 | :---: | :---: | :---: | :---: | :---: |
-|ice40up5k-sg48|U?|iCE40UP5K|iCE40 UltraPlus family from Lattice Semiconductor is 
-an ultra-low power FPGA and sensor manager 
-designed for ultra
--
-low power mobile a
-pplications, such 
-as smartphones, tablets and hand-held devices.|[./lib_lattice](../tree/master/./lib_lattice)|
-|ice40up5k-wlscp30|U?|iCE40UP5K-UWG30|iCE40 UltraPlus family from Lattice Semiconductor is
-an ultra-low power FPGA and sensor manager.|[./lib_lattice](../tree/master/./lib_lattice)|
+|ice40up5k-sg48|U?|iCE40UP5K|iCE40 UltraPlus family from Lattice Semiconductor is  an ultra-low power FPGA and sensor manager  designed for ultra - low power mobile a pplications, such  as smartphones, tablets and hand-held devices.|[./lib_lattice](../tree/master/./lib_lattice)|
+|ice40up5k-wlscp30|U?|iCE40UP5K-UWG30|iCE40 UltraPlus family from Lattice Semiconductor is an ultra-low power FPGA and sensor manager.|[./lib_lattice](../tree/master/./lib_lattice)|
   
 
 ## ./lib_lineartech
@@ -1321,13 +1288,9 @@ an ultra-low power FPGA and sensor manager.|[./lib_lattice](../tree/master/./lib
 
 |id|designator|Comment|description|library|
 | :---: | :---: | :---: | :---: | :---: |
-|lt6018|U?|LT6018|33V, Ultralow Noise,
-Precision Op Amp|[./lib_lineartech](../tree/master/./lib_lineartech)|
-|ltc2850|U?|LTC2850|3.3V 20Mbps RS485/RS422
-Transceivers|[./lib_lineartech](../tree/master/./lib_lineartech)|
-|ltc3265|U?|LTC3265|Low Noise Dual Supply
-with Boost and Inverting
-Charge Pumps|[./lib_lineartech](../tree/master/./lib_lineartech)|
+|lt6018|U?|LT6018|33V, Ultralow Noise, Precision Op Amp|[./lib_lineartech](../tree/master/./lib_lineartech)|
+|ltc2850|U?|LTC2850|3.3V 20Mbps RS485/RS422 Transceivers|[./lib_lineartech](../tree/master/./lib_lineartech)|
+|ltc3265|U?|LTC3265|Low Noise Dual Supply with Boost and Inverting Charge Pumps|[./lib_lineartech](../tree/master/./lib_lineartech)|
 |ltc7800|U?|LTC7800|Low IQ, 60V, High Frequency Synchronous Step-Down Controller|[./lib_lineartech](../tree/master/./lib_lineartech)|
   
 
@@ -1376,8 +1339,7 @@ Charge Pumps|[./lib_lineartech](../tree/master/./lib_lineartech)|
 
 |id|designator|Comment|description|library|
 | :---: | :---: | :---: | :---: | :---: |
-|murata3200|L?|3200|3200 Series
-Vertical Mount Toroidal Inductors|[./lib_murata](../tree/master/./lib_murata)|
+|murata3200|L?|3200|3200 Series Vertical Mount Toroidal Inductors|[./lib_murata](../tree/master/./lib_murata)|
   
 
 ## ./lib_nvidia
@@ -1928,14 +1890,11 @@ Vertical Mount Toroidal Inductors|[./lib_murata](../tree/master/./lib_murata)|
 |MC-ARM-STM32F4X9-SQ208|U?||ARM Cortex-M4 32-bit MCU+FPU, 225 DMIPS, 1024 kB Flash, 256 kB Internal RAM, 168 I/Os, 208-pin LQFP, -40 to 85 degC, Tray|[./lib_st](../tree/master/./lib_st)|
 |esda25w|D?|ESDA25W|TRANSIL array for data protection|[./lib_st](../tree/master/./lib_st)|
 |lsm6dsmtr|U?|LSM6DSMTR|6DOF IMU acc+gyro|[./lib_st](../tree/master/./lib_st)|
-|spsgrf-868|RF?|SPSGRF-868|Sub-GHz (868 or 915 MHz) low power programmable RF
-transceiver modules|[./lib_st](../tree/master/./lib_st)|
-|spsgrf-915|RF?|SPSGRF-915|Sub-GHz (868 or 915 MHz) low power programmable RF
-transceiver modules|[./lib_st](../tree/master/./lib_st)|
+|spsgrf-868|RF?|SPSGRF-868|Sub-GHz (868 or 915 MHz) low power programmable RF transceiver modules|[./lib_st](../tree/master/./lib_st)|
+|spsgrf-915|RF?|SPSGRF-915|Sub-GHz (868 or 915 MHz) low power programmable RF transceiver modules|[./lib_st](../tree/master/./lib_st)|
 |stm32f723iek6|U?|stm32f723iek6||[./lib_st](../tree/master/./lib_st)|
 |stm32l011f4u|U?|STM32L011F4||[./lib_st](../tree/master/./lib_st)|
-|stm32l082kbu6|U?|STM32L082KBU6|Ultra-low-power 32-bit MCU Arm-based Cortex-M0+, up to 192KB
-Flash, 20KB SRAM, 6KB EEPROM, USB, ADC, DACs, AES|[./lib_st](../tree/master/./lib_st)|
+|stm32l082kbu6|U?|STM32L082KBU6|Ultra-low-power 32-bit MCU Arm-based Cortex-M0+, up to 192KB Flash, 20KB SRAM, 6KB EEPROM, USB, ADC, DACs, AES|[./lib_st](../tree/master/./lib_st)|
 |stusb4500qtr|U?|STUSB4500|Standalone USB PD sink controller with short-to-VBUS protections|[./lib_st](../tree/master/./lib_st)|
   
 
@@ -1977,8 +1936,7 @@ Flash, 20KB SRAM, 6KB EEPROM, USB, ADC, DACs, AES|[./lib_st](../tree/master/./li
 |ina219aidcnx|U?|INA219AIDCNx|INA219 Zero-Drift, Bidirectional Current/Power Monitor With I2C Interface|[./lib_ti](../tree/master/./lib_ti)|
 |ina3221|U?|INA3221|Triple-Channel, High-Side Measurement. Shunt and Bus Voltage Monitor with I 2 C- and SMBUS-Compatible Interface|[./lib_ti](../tree/master/./lib_ti)|
 |lm5050-1|U?|LM505-1|High-Side OR-ing FET Controller|[./lib_ti](../tree/master/./lib_ti)|
-|lm5069|U?|LM5069|Positive High-Voltage Hot Swap and In-Rush Current Controller
-With Power Limiting|[./lib_ti](../tree/master/./lib_ti)|
+|lm5069|U?|LM5069|Positive High-Voltage Hot Swap and In-Rush Current Controller With Power Limiting|[./lib_ti](../tree/master/./lib_ti)|
 |lmg1205|U?|LMG1205|80-V, 1.2-A to 5-A, Half Bridge GaN Driver with Integrated Bootstrap Diode|[./lib_ti](../tree/master/./lib_ti)|
 |sn65hvd72|U?|SN65HVD72|3.3-V Supply RS-485 With IEC ESD Protection|[./lib_ti](../tree/master/./lib_ti)|
 |sn74lv4t125|U?|74LV4T125A|Quadruple Bus Buffer Gates With 3-State Outputs|[./lib_ti](../tree/master/./lib_ti)|
@@ -2531,8 +2489,7 @@ With Power Limiting|[./lib_ti](../tree/master/./lib_ti)|
 |2199230-4|J?|2199230-4|M.2 NGFF, M.2 Connectors, Connector Height .165 in [4.2 mm], E Keying Code, Gold, Board-to-Board, 67 Position, .5mm [.02in] Centerline|[./lib_te](../tree/master/./lib_te)|
 |nvidia_jetson_xavier_nx|J?|2309413-1|NVIDIA Jetson Xavier NX System-on-Module Volta GPU + Carmel CPU+ 8GB LPDDR4x + 16GB eMMC 5.1|[./lib_nvidia](../tree/master/./lib_nvidia)|
 |hdr_2x5|J?|2x5|2x5 Header|[./lib_connectors](../tree/master/./lib_connectors)|
-|murata3200|L?|3200|3200 Series
-Vertical Mount Toroidal Inductors|[./lib_murata](../tree/master/./lib_murata)|
+|murata3200|L?|3200|3200 Series Vertical Mount Toroidal Inductors|[./lib_murata](../tree/master/./lib_murata)|
 |430450617|J?|430450617|Micro-Fit 3.0 Vertical Header, 3.00mm Pitch, Dual Row, 6 Circuits, with PCB Press-fit Metal Retention Clip, Gold, Glow-Wire Capable, Black|[./lib_molex](../tree/master/./lib_molex)|
 |ke53|J?|53|Cylindrical Battery Contacts, Clips, Holders & Springs SMT Battery clip FOR AA|[./lib_keystone](../tree/master/./lib_keystone)|
 |532610471|J?|532610471|1.25mm Pitch, PicoBlade PCB Header, Single Row, Right-Angle, Surface Mount, Tin (Sn) Plating, Friction Lock, 4 Circuits, Tape and Reel|[./lib_molex](../tree/master/./lib_molex)|
@@ -2599,16 +2556,12 @@ Vertical Mount Toroidal Inductors|[./lib_murata](../tree/master/./lib_murata)|
 |EPC2019|Q?|=MFGPN|200V 9A 43mE|[./lib_epc](../tree/master/./lib_epc)|
 |GS66516B|Q?|=value|GAN TRANS E-MODE 650V 60A BOT SIDE COOL|[./lib_gansystems](../tree/master/./lib_gansystems)|
 |testpoint|TP?|?|Test point|[./lib_passives](../tree/master/./lib_passives)|
-|acs70331|U?|ACS70331|High Sensitivity, 1 MHz, GMR-Based Current Sensor IC
-in Space-Saving Low Resistance QFN package|[./lib_allegro](../tree/master/./lib_allegro)|
-|ad7150|U?|AD7150|Ultra-Low Power, 2-Channel, Capacitance
-Converter for Proximity Sensing|[./lib_analog](../tree/master/./lib_analog)|
-|ad8429brz|U?|AD8429BRZ|1 nV/vHz Low Noise
-Instrumentation Amplifier|[./lib_analog](../tree/master/./lib_analog)|
+|acs70331|U?|ACS70331|High Sensitivity, 1 MHz, GMR-Based Current Sensor IC in Space-Saving Low Resistance QFN package|[./lib_allegro](../tree/master/./lib_allegro)|
+|ad7150|U?|AD7150|Ultra-Low Power, 2-Channel, Capacitance Converter for Proximity Sensing|[./lib_analog](../tree/master/./lib_analog)|
+|ad8429brz|U?|AD8429BRZ|1 nV/vHz Low Noise Instrumentation Amplifier|[./lib_analog](../tree/master/./lib_analog)|
 |adf4158|U?|ADF4158|Direct Modulation/Waveform Generating, 6.1 GHz, Fractional-N Frequency Synthesizer|[./lib_analog](../tree/master/./lib_analog)|
 |adf4159|U?|ADF4159|Direct Modulation/Fast Waveform Generating, 13 GHz, Fractional-N Frequency Synthesizer|[./lib_analog](../tree/master/./lib_analog)|
-|adg5213|U?|ADG5213|High Voltage Latch-Up Proof,
-Quad SPST Switches|[./lib_analog](../tree/master/./lib_analog)|
+|adg5213|U?|ADG5213|High Voltage Latch-Up Proof, Quad SPST Switches|[./lib_analog](../tree/master/./lib_analog)|
 |ap22811a|U?|AP22811A|SINGLE CHANNEL POWER DISTRIBUTION LOAD SWITCH|[./lib_diodesinc](../tree/master/./lib_diodesinc)|
 |diode_dual_cc|D?|BAS40-5|Diode Common Cathode|[./lib_actives](../tree/master/./lib_actives)|
 |diode_dual_ca|D?|BAS40-6|Diode Common Anode|[./lib_actives](../tree/master/./lib_actives)|
@@ -2619,8 +2572,7 @@ Quad SPST Switches|[./lib_analog](../tree/master/./lib_analog)|
 |csd87588n|U?|CSD87588N|Synchronous Buck NexFET� Power Block II|[./lib_ti](../tree/master/./lib_ti)|
 |cx90m-16p|J?|CX90M-16P|USB - C USB 2.0 OTG Receptacle Connector|[./lib_hirose](../tree/master/./lib_hirose)|
 |diode|D?|DFLS2100|2.0A HIGH VOLTAGE SCHOTTKY BARRIER RECTIFIER|[./lib_diodesinc](../tree/master/./lib_diodesinc)|
-|dmg1013uw|Q?|DMG1013UW|P-CHANNEL ENHANCEM
-ENT MODE MOSFET|[./lib_diodesinc](../tree/master/./lib_diodesinc)|
+|dmg1013uw|Q?|DMG1013UW|P-CHANNEL ENHANCEM ENT MODE MOSFET|[./lib_diodesinc](../tree/master/./lib_diodesinc)|
 |dmn26d0ut|Q?|DMN26D0UT|N-channel MOSFET|[./lib_diodesinc](../tree/master/./lib_diodesinc)|
 |drv8833rty|U?|DRV8833RTY|Dual H-Bridge Motor Driver|[./lib_ti](../tree/master/./lib_ti)|
 |drv8835|U?|DRV8835|Dual Low-VoltageH-BridgeIC|[./lib_ti](../tree/master/./lib_ti)|
@@ -2678,17 +2630,12 @@ ENT MODE MOSFET|[./lib_diodesinc](../tree/master/./lib_diodesinc)|
 |irfh3702|Q?|IRFH3702|HEXFET Power MOSFET|[./lib_infineon](../tree/master/./lib_infineon)|
 |irfhm9331|Q?|IRFHM9331|HEXFET Power MOSFET|[./lib_infineon](../tree/master/./lib_infineon)|
 |lm5050-1|U?|LM505-1|High-Side OR-ing FET Controller|[./lib_ti](../tree/master/./lib_ti)|
-|lm5069|U?|LM5069|Positive High-Voltage Hot Swap and In-Rush Current Controller
-With Power Limiting|[./lib_ti](../tree/master/./lib_ti)|
+|lm5069|U?|LM5069|Positive High-Voltage Hot Swap and In-Rush Current Controller With Power Limiting|[./lib_ti](../tree/master/./lib_ti)|
 |lmg1205|U?|LMG1205|80-V, 1.2-A to 5-A, Half Bridge GaN Driver with Integrated Bootstrap Diode|[./lib_ti](../tree/master/./lib_ti)|
 |lsm6dsmtr|U?|LSM6DSMTR|6DOF IMU acc+gyro|[./lib_st](../tree/master/./lib_st)|
-|lt6018|U?|LT6018|33V, Ultralow Noise,
-Precision Op Amp|[./lib_lineartech](../tree/master/./lib_lineartech)|
-|ltc2850|U?|LTC2850|3.3V 20Mbps RS485/RS422
-Transceivers|[./lib_lineartech](../tree/master/./lib_lineartech)|
-|ltc3265|U?|LTC3265|Low Noise Dual Supply
-with Boost and Inverting
-Charge Pumps|[./lib_lineartech](../tree/master/./lib_lineartech)|
+|lt6018|U?|LT6018|33V, Ultralow Noise, Precision Op Amp|[./lib_lineartech](../tree/master/./lib_lineartech)|
+|ltc2850|U?|LTC2850|3.3V 20Mbps RS485/RS422 Transceivers|[./lib_lineartech](../tree/master/./lib_lineartech)|
+|ltc3265|U?|LTC3265|Low Noise Dual Supply with Boost and Inverting Charge Pumps|[./lib_lineartech](../tree/master/./lib_lineartech)|
 |ltc4370xms|U?|LTC4370xMS|Two-Supply Diode-OR Current Balancing Controller|[./lib_analog](../tree/master/./lib_analog)|
 |ltc4421xuhe|U?|LTC4421xUHE|High Power Prioritized PowerPath Controller|[./lib_analog](../tree/master/./lib_analog)|
 |ltc7800|U?|LTC7800|Low IQ, 60V, High Frequency Synchronous Step-Down Controller|[./lib_lineartech](../tree/master/./lib_lineartech)|
@@ -2725,10 +2672,8 @@ Charge Pumps|[./lib_lineartech](../tree/master/./lib_lineartech)|
 |sllb120300|S?|SLLB120300|Compact and low-profile horizontal type for various applications|[./lib_alps](../tree/master/./lib_alps)|
 |sn65hvd72|U?|SN65HVD72|3.3-V Supply RS-485 With IEC ESD Protection|[./lib_ti](../tree/master/./lib_ti)|
 |sn74lvc1t45|U?|SN74LVC1T45|Single-Bit Dual-Supply Bus Transceiver With Configurable Voltage Translation and 3-State Outputs|[./lib_ti](../tree/master/./lib_ti)|
-|spsgrf-868|RF?|SPSGRF-868|Sub-GHz (868 or 915 MHz) low power programmable RF
-transceiver modules|[./lib_st](../tree/master/./lib_st)|
-|spsgrf-915|RF?|SPSGRF-915|Sub-GHz (868 or 915 MHz) low power programmable RF
-transceiver modules|[./lib_st](../tree/master/./lib_st)|
+|spsgrf-868|RF?|SPSGRF-868|Sub-GHz (868 or 915 MHz) low power programmable RF transceiver modules|[./lib_st](../tree/master/./lib_st)|
+|spsgrf-915|RF?|SPSGRF-915|Sub-GHz (868 or 915 MHz) low power programmable RF transceiver modules|[./lib_st](../tree/master/./lib_st)|
 |sqp500jb|38|SQP500JB|Axial lead Type Cement resistor|[./lib_yageo](../tree/master/./lib_yageo)|
 |SQP500JB-0R56|R?|SQP500JB-0R56|Axial lead Type Cement resistor|[./lib_yageo](../tree/master/./lib_yageo)|
 |SQP500JB-1R1|R?|SQP500JB-1R1|Axial lead Type Cement resistor|[./lib_yageo](../tree/master/./lib_yageo)|
@@ -2739,8 +2684,7 @@ transceiver modules|[./lib_st](../tree/master/./lib_st)|
 |ssm3J15fu,lf|Q?|SSM3J15FU,LF|Field Effect Transistor Silicon P Channel MOS Type|[./lib_toshiba](../tree/master/./lib_toshiba)|
 |ssm6l61nulf|U?|SSM6L61NU,LF|2 MOSFET in one package. 1 NMOS and one PMOS.|[./lib_toshiba](../tree/master/./lib_toshiba)|
 |stm32l011f4u|U?|STM32L011F4||[./lib_st](../tree/master/./lib_st)|
-|stm32l082kbu6|U?|STM32L082KBU6|Ultra-low-power 32-bit MCU Arm-based Cortex-M0+, up to 192KB
-Flash, 20KB SRAM, 6KB EEPROM, USB, ADC, DACs, AES|[./lib_st](../tree/master/./lib_st)|
+|stm32l082kbu6|U?|STM32L082KBU6|Ultra-low-power 32-bit MCU Arm-based Cortex-M0+, up to 192KB Flash, 20KB SRAM, 6KB EEPROM, USB, ADC, DACs, AES|[./lib_st](../tree/master/./lib_st)|
 |stusb4500qtr|U?|STUSB4500|Standalone USB PD sink controller with short-to-VBUS protections|[./lib_st](../tree/master/./lib_st)|
 |hdr_swd|J?|SWD|SWD Header|[./lib_connectors](../tree/master/./lib_connectors)|
 |si3493ddv|Q?|Si3493DDV|P-Channel 20 V (D-S) MOSFET|[./lib_vishay](../tree/master/./lib_vishay)|
@@ -2764,15 +2708,8 @@ Flash, 20KB SRAM, 6KB EEPROM, USB, ADC, DACs, AES|[./lib_st](../tree/master/./li
 |led_irr_ind|D?|VSMD66694|Dual Individual Infrared+red LED|[./lib_actives](../tree/master/./lib_actives)|
 |xmlctw|D?|XMLCTW||[./lib_cree](../tree/master/./lib_cree)|
 |xt60pt-m|P?|XT60PT-M||[./lib_amass](../tree/master/./lib_amass)|
-|ice40up5k-sg48|U?|iCE40UP5K|iCE40 UltraPlus family from Lattice Semiconductor is 
-an ultra-low power FPGA and sensor manager 
-designed for ultra
--
-low power mobile a
-pplications, such 
-as smartphones, tablets and hand-held devices.|[./lib_lattice](../tree/master/./lib_lattice)|
-|ice40up5k-wlscp30|U?|iCE40UP5K-UWG30|iCE40 UltraPlus family from Lattice Semiconductor is
-an ultra-low power FPGA and sensor manager.|[./lib_lattice](../tree/master/./lib_lattice)|
+|ice40up5k-sg48|U?|iCE40UP5K|iCE40 UltraPlus family from Lattice Semiconductor is  an ultra-low power FPGA and sensor manager  designed for ultra - low power mobile a pplications, such  as smartphones, tablets and hand-held devices.|[./lib_lattice](../tree/master/./lib_lattice)|
+|ice40up5k-wlscp30|U?|iCE40UP5K-UWG30|iCE40 UltraPlus family from Lattice Semiconductor is an ultra-low power FPGA and sensor manager.|[./lib_lattice](../tree/master/./lib_lattice)|
 |mpcie_edge_conn|J?|mini PCIe||[./lib_edgeconnectors](../tree/master/./lib_edgeconnectors)|
 |stm32f723iek6|U?|stm32f723iek6||[./lib_st](../tree/master/./lib_st)|
 |tps56120x|U?|tps56120x|4.5-V to 17-V Input, 1-A Synchronous  Step-Down  Voltage  Regulator  in 6-Pin  SOT-23|[./lib_ti](../tree/master/./lib_ti)|
