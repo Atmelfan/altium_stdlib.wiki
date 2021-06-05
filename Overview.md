@@ -3,10 +3,8 @@ Overview
 ========
 
 
-⚠️Automatically generated page. Any changes will be overwritten. ⚠  
+⚠️ Automatically generated page. Any changes will be overwritten.  
 
-
-##--[
 Contents
 ========
 
@@ -87,7 +85,7 @@ Contents
 	* [./lib_wima](#lib_wima)
 	* [./lib_yageo](#lib_yageo)
 * [By part number](#by-part-number)
-]--##
+
 # By designator
   
 
@@ -2718,6 +2716,3 @@ Contents
 |mpcie_edge_conn|J?|mini PCIe||[./lib_edgeconnectors](../tree/master/./lib_edgeconnectors)|
 |stm32f723iek6|U?|stm32f723iek6||[./lib_st](../tree/master/./lib_st)|
 |tps56120x|U?|tps56120x|4.5-V to 17-V Input, 1-A Synchronous  Step-Down  Voltage  Regulator  in 6-Pin  SOT-23|[./lib_ti](../tree/master/./lib_ti)|
-
-
-⚠️Automatically generated page. Any changes will be overwritten. ⚠
