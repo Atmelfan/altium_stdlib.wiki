@@ -44,6 +44,7 @@ Contents
 	* [lib_amass](#lib_amass)
 	* [lib_amphenol](#lib_amphenol)
 	* [lib_analog](#lib_analog)
+	* [lib_bosch](#lib_bosch)
 	* [lib_bourns](#lib_bourns)
 	* [lib_coilcraft](#lib_coilcraft)
 	* [lib_connectors](#lib_connectors)
@@ -134,6 +135,7 @@ Contents
 |led_irr_ind|D?|VSMD66694|Dual Individual Infrared+red LED|[lib_actives](../tree/master/lib_actives)|
 |led_rgb_ca|D?|*|RGB LED Common anode|[lib_actives](../tree/master/lib_actives)|
 |led_rgb_ca_1|D?|*|RGB LED Common cathode|[lib_actives](../tree/master/lib_actives)|
+|nsr0620p2t5g|D?|NSR0620P2T5G|500 mA, 20 V, Schottky Barrier Diode|[lib_onsemi](../tree/master/lib_onsemi)|
 |nts12100emfs|D?|NTS12100EMFS|Very Low LeakageTrench-based SchottkyRectifier|[lib_onsemi](../tree/master/lib_onsemi)|
 |tpd4e02b04d|D?|TPD4E02B04DQAR|4-Channel ESD Protection Diode for USB Type-C and HDMI 2.0|[lib_ti](../tree/master/lib_ti)|
 |xmlctw|D?|XMLCTW||[lib_cree](../tree/master/lib_cree)|
@@ -458,6 +460,8 @@ Contents
 |id|designator|Comment|description|library|
 | :---: | :---: | :---: | :---: | :---: |
 |10mxxsxu169|U?|10M08SAU169|MAX10 FPGA 10M08SAU169|[lib_altera](../tree/master/lib_altera)|
+|74lvc1g07gw|U?|74LVC1G07GW|Buffer with open-drain output|[lib_nxp](../tree/master/lib_nxp)|
+|74lvc1g126gw|U?|74LVC1G126GW|Bus buffer/line driver; 3-state|[lib_nxp](../tree/master/lib_nxp)|
 |74lvc1t45dw-7|U?|74LVC1T45DW-7|SINGLE BIT DUAL POWER SUPPLY TRANSLATING TRANSCEIVER WITH 3 STATE OUTPUTS|[lib_diodesinc](../tree/master/lib_diodesinc)|
 |74lvc1t45fz4-7|U?|74LVC1T45FZ4-7|SINGLE BIT DUAL POWER SUPPLY TRANSLATING TRANSCEIVER WITH 3 STATE OUTPUTS|[lib_diodesinc](../tree/master/lib_diodesinc)|
 |MC-ARM-STM32F030-IL20|U?||ARM Cortex-M0 32-bit MCU, 16 KB Flash, 4 KB Internal RAM, 15 I/Os, 20-pin TSSOP, -40 to 85 degC, Tube|[lib_st](../tree/master/lib_st)|
@@ -899,6 +903,7 @@ Contents
 |adf4159|U?|ADF4159|Direct Modulation/Fast Waveform Generating, 13 GHz, Fractional-N Frequency Synthesizer|[lib_analog](../tree/master/lib_analog)|
 |adg5213|U?|ADG5213|High Voltage Latch-Up Proof, Quad SPST Switches|[lib_analog](../tree/master/lib_analog)|
 |ap22811a|U?|AP22811A|SINGLE CHANNEL POWER DISTRIBUTION LOAD SWITCH|[lib_diodesinc](../tree/master/lib_diodesinc)|
+|bno055|U?|BNO055|Intelligent 9-axis absolute orientation sensor|[lib_bosch](../tree/master/lib_bosch)|
 |bq25703a|U?|BQ25703A|I2C Multi-Chemistry Battery Buck-Boost Charge Controller With System Power Monitor and Processor Hot Monitor|[lib_ti](../tree/master/lib_ti)|
 |bq2960xx|U?|BQ2960XX|BQ296xxx Overvoltage Protection for 2-Series, 3-Series, and 4-Series Cell Li-Ion Batteries with Regulated Output Supply|[lib_ti](../tree/master/lib_ti)|
 |bq2961xx|U?|BQ2961XX|BQ296xxx Overvoltage Protection for 2-Series, 3-Series, and 4-Series Cell Li-Ion Batteries with Regulated Output Supply|[lib_ti](../tree/master/lib_ti)|
@@ -938,6 +943,7 @@ Contents
 |mcp6v61u|U?|MCP6V61U|80 �A, 1 MHz Zero-Drift Op Amps|[lib_microchip](../tree/master/lib_microchip)|
 |mic5365|U?|MIC5365/6|5pin voltage regulator|[lib_microchip](../tree/master/lib_microchip)|
 |mic5365|U?|MIC5213-X.X|Teeny� SC-70 �Cap Low-Dropout Regulator|[lib_microchip](../tree/master/lib_microchip)|
+|nc7sz38p5x|U?|NC7SZ38P5X|TinyLogic UHS 2-Input NAND Gate, Open Drain Output|[lib_onsemi](../tree/master/lib_onsemi)|
 |pca9633dp2|U?|PCA9633DP2|4-bit Fm+ I2C-bus LED driver|[lib_nxp](../tree/master/lib_nxp)|
 |pca9685bs|U?|PCA9685BS|16-channel, 12-bit PWM Fm+ I2C-bus LED controller|[lib_nxp](../tree/master/lib_nxp)|
 |raspberry_2x20_con|U?|Raspberry PI|Raspberry PI 2x20 connector|[lib_raspberry](../tree/master/lib_raspberry)|
@@ -1053,6 +1059,14 @@ Contents
 |adg5213|U?|ADG5213|High Voltage Latch-Up Proof, Quad SPST Switches|[lib_analog](../tree/master/lib_analog)|
 |ltc4370xms|U?|LTC4370xMS|Two-Supply Diode-OR Current Balancing Controller|[lib_analog](../tree/master/lib_analog)|
 |ltc4421xuhe|U?|LTC4421xUHE|High Power Prioritized PowerPath Controller|[lib_analog](../tree/master/lib_analog)|
+  
+
+## lib_bosch
+  
+
+|id|designator|Comment|description|library|
+| :---: | :---: | :---: | :---: | :---: |
+|bno055|U?|BNO055|Intelligent 9-axis absolute orientation sensor|[lib_bosch](../tree/master/lib_bosch)|
   
 
 ## lib_bourns
@@ -1359,6 +1373,8 @@ Contents
 
 |id|designator|Comment|description|library|
 | :---: | :---: | :---: | :---: | :---: |
+|74lvc1g07gw|U?|74LVC1G07GW|Buffer with open-drain output|[lib_nxp](../tree/master/lib_nxp)|
+|74lvc1g126gw|U?|74LVC1G126GW|Bus buffer/line driver; 3-state|[lib_nxp](../tree/master/lib_nxp)|
 |pca9633dp2|U?|PCA9633DP2|4-bit Fm+ I2C-bus LED driver|[lib_nxp](../tree/master/lib_nxp)|
 |pca9685bs|U?|PCA9685BS|16-channel, 12-bit PWM Fm+ I2C-bus LED controller|[lib_nxp](../tree/master/lib_nxp)|
   
@@ -1372,6 +1388,8 @@ Contents
 |fsusb42|U?|FSUSB42|USB Multiplexer|[lib_onsemi](../tree/master/lib_onsemi)|
 |mmbt3904lt1g|Q?|MMBT3904LT1G|NPN General Purpose Transistor|[lib_onsemi](../tree/master/lib_onsemi)|
 |mmbt3906lt1g|Q?|MMBT3906LT1G|PNP General Purpose Transistor|[lib_onsemi](../tree/master/lib_onsemi)|
+|nc7sz38p5x|U?|NC7SZ38P5X|TinyLogic UHS 2-Input NAND Gate, Open Drain Output|[lib_onsemi](../tree/master/lib_onsemi)|
+|nsr0620p2t5g|D?|NSR0620P2T5G|500 mA, 20 V, Schottky Barrier Diode|[lib_onsemi](../tree/master/lib_onsemi)|
 |ntr4003n|Q?|NTR4003N|N-channel Mosfet|[lib_onsemi](../tree/master/lib_onsemi)|
 |nts12100emfs|D?|NTS12100EMFS|Very Low LeakageTrench-based SchottkyRectifier|[lib_onsemi](../tree/master/lib_onsemi)|
 |qre1113|RFX?|QRE1113|Miniature Reflective Object Sensor|[lib_onsemi](../tree/master/lib_onsemi)|
@@ -2501,6 +2519,8 @@ Contents
 |tps7a0512pdbvr|U?|595-TPS7A0512PDBVR|TPS7A05 1-�A Ultralow IQ, 200-mA, Low-Dropout Regulator|[lib_ti](../tree/master/lib_ti)|
 |pomona_72930|T?|72930|Panel Mount IEC 61010 4mm (0.16in) Jack for Sheathed Plugs|[lib_pomona](../tree/master/lib_pomona)|
 |sn74lv4t125|U?|74LV4T125A|Quadruple Bus Buffer Gates With 3-State Outputs|[lib_ti](../tree/master/lib_ti)|
+|74lvc1g07gw|U?|74LVC1G07GW|Buffer with open-drain output|[lib_nxp](../tree/master/lib_nxp)|
+|74lvc1g126gw|U?|74LVC1G126GW|Bus buffer/line driver; 3-state|[lib_nxp](../tree/master/lib_nxp)|
 |74lvc1t45dw-7|U?|74LVC1T45DW-7|SINGLE BIT DUAL POWER SUPPLY TRANSLATING TRANSCEIVER WITH 3 STATE OUTPUTS|[lib_diodesinc](../tree/master/lib_diodesinc)|
 |74lvc1t45fz4-7|U?|74LVC1T45FZ4-7|SINGLE BIT DUAL POWER SUPPLY TRANSLATING TRANSCEIVER WITH 3 STATE OUTPUTS|[lib_diodesinc](../tree/master/lib_diodesinc)|
 |EPC2034C|Q?|=MFGPN|200V 8mE|[lib_epc](../tree/master/lib_epc)|
@@ -2568,6 +2588,7 @@ Contents
 |ap22811a|U?|AP22811A|SINGLE CHANNEL POWER DISTRIBUTION LOAD SWITCH|[lib_diodesinc](../tree/master/lib_diodesinc)|
 |diode_dual_cc|D?|BAS40-5|Diode Common Cathode|[lib_actives](../tree/master/lib_actives)|
 |diode_dual_ca|D?|BAS40-6|Diode Common Anode|[lib_actives](../tree/master/lib_actives)|
+|bno055|U?|BNO055|Intelligent 9-axis absolute orientation sensor|[lib_bosch](../tree/master/lib_bosch)|
 |bq25703a|U?|BQ25703A|I2C Multi-Chemistry Battery Buck-Boost Charge Controller With System Power Monitor and Processor Hot Monitor|[lib_ti](../tree/master/lib_ti)|
 |bq2960xx|U?|BQ2960XX|BQ296xxx Overvoltage Protection for 2-Series, 3-Series, and 4-Series Cell Li-Ion Batteries with Regulated Output Supply|[lib_ti](../tree/master/lib_ti)|
 |bq2961xx|U?|BQ2961XX|BQ296xxx Overvoltage Protection for 2-Series, 3-Series, and 4-Series Cell Li-Ion Batteries with Regulated Output Supply|[lib_ti](../tree/master/lib_ti)|
@@ -2651,6 +2672,8 @@ Contents
 |mic5365|U?|MIC5365/6|5pin voltage regulator|[lib_microchip](../tree/master/lib_microchip)|
 |mmbt3904lt1g|Q?|MMBT3904LT1G|NPN General Purpose Transistor|[lib_onsemi](../tree/master/lib_onsemi)|
 |mmbt3906lt1g|Q?|MMBT3906LT1G|PNP General Purpose Transistor|[lib_onsemi](../tree/master/lib_onsemi)|
+|nc7sz38p5x|U?|NC7SZ38P5X|TinyLogic UHS 2-Input NAND Gate, Open Drain Output|[lib_onsemi](../tree/master/lib_onsemi)|
+|nsr0620p2t5g|D?|NSR0620P2T5G|500 mA, 20 V, Schottky Barrier Diode|[lib_onsemi](../tree/master/lib_onsemi)|
 |ntr4003n|Q?|NTR4003N|N-channel Mosfet|[lib_onsemi](../tree/master/lib_onsemi)|
 |nts12100emfs|D?|NTS12100EMFS|Very Low LeakageTrench-based SchottkyRectifier|[lib_onsemi](../tree/master/lib_onsemi)|
 |pa5004.222nlt|L?|PA5004.222NLT|High Current Composite Inductor|[lib_pulse](../tree/master/lib_pulse)|
