@@ -935,6 +935,7 @@ Contents
 |lt6018|U?|LT6018|33V, Ultralow Noise, Precision Op Amp|[lib_lineartech](../tree/master/lib_lineartech)|
 |ltc2850|U?|LTC2850|3.3V 20Mbps RS485/RS422 Transceivers|[lib_lineartech](../tree/master/lib_lineartech)|
 |ltc3265|U?|LTC3265|Low Noise Dual Supply with Boost and Inverting Charge Pumps|[lib_lineartech](../tree/master/lib_lineartech)|
+|ltc3869|U?|LTC3869|Dual, 2-Phase Synchronous Step-Down DC/DC Controllers|[lib_analog](../tree/master/lib_analog)|
 |ltc4370xms|U?|LTC4370xMS|Two-Supply Diode-OR Current Balancing Controller|[lib_analog](../tree/master/lib_analog)|
 |ltc4421xuhe|U?|LTC4421xUHE|High Power Prioritized PowerPath Controller|[lib_analog](../tree/master/lib_analog)|
 |ltc7800|U?|LTC7800|Low IQ, 60V, High Frequency Synchronous Step-Down Controller|[lib_lineartech](../tree/master/lib_lineartech)|
@@ -1057,6 +1058,7 @@ Contents
 |adf4158|U?|ADF4158|Direct Modulation/Waveform Generating, 6.1 GHz, Fractional-N Frequency Synthesizer|[lib_analog](../tree/master/lib_analog)|
 |adf4159|U?|ADF4159|Direct Modulation/Fast Waveform Generating, 13 GHz, Fractional-N Frequency Synthesizer|[lib_analog](../tree/master/lib_analog)|
 |adg5213|U?|ADG5213|High Voltage Latch-Up Proof, Quad SPST Switches|[lib_analog](../tree/master/lib_analog)|
+|ltc3869|U?|LTC3869|Dual, 2-Phase Synchronous Step-Down DC/DC Controllers|[lib_analog](../tree/master/lib_analog)|
 |ltc4370xms|U?|LTC4370xMS|Two-Supply Diode-OR Current Balancing Controller|[lib_analog](../tree/master/lib_analog)|
 |ltc4421xuhe|U?|LTC4421xUHE|High Power Prioritized PowerPath Controller|[lib_analog](../tree/master/lib_analog)|
   
@@ -2660,6 +2662,7 @@ Contents
 |lt6018|U?|LT6018|33V, Ultralow Noise, Precision Op Amp|[lib_lineartech](../tree/master/lib_lineartech)|
 |ltc2850|U?|LTC2850|3.3V 20Mbps RS485/RS422 Transceivers|[lib_lineartech](../tree/master/lib_lineartech)|
 |ltc3265|U?|LTC3265|Low Noise Dual Supply with Boost and Inverting Charge Pumps|[lib_lineartech](../tree/master/lib_lineartech)|
+|ltc3869|U?|LTC3869|Dual, 2-Phase Synchronous Step-Down DC/DC Controllers|[lib_analog](../tree/master/lib_analog)|
 |ltc4370xms|U?|LTC4370xMS|Two-Supply Diode-OR Current Balancing Controller|[lib_analog](../tree/master/lib_analog)|
 |ltc4421xuhe|U?|LTC4421xUHE|High Power Prioritized PowerPath Controller|[lib_analog](../tree/master/lib_analog)|
 |ltc7800|U?|LTC7800|Low IQ, 60V, High Frequency Synchronous Step-Down Controller|[lib_lineartech](../tree/master/lib_lineartech)|
