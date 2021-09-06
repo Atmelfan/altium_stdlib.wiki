@@ -28,6 +28,7 @@ Contents
 	* [R?](#r)
 	* [RF?](#rf)
 	* [RFX?](#rfx)
+	* [RN?](#rn)
 	* [S?](#s)
 	* [SHD?](#shd)
 	* [SW?](#sw)
@@ -397,6 +398,14 @@ Contents
 |id|designator|Comment|description|library|
 | :---: | :---: | :---: | :---: | :---: |
 |qre1113|RFX?|QRE1113|Miniature Reflective Object Sensor|[lib_onsemi](../tree/master/lib_onsemi)|
+  
+
+## RN?
+  
+
+|id|designator|Comment|description|library|
+| :---: | :---: | :---: | :---: | :---: |
+|res_array4|RN?|*|Resistor network|[lib_passives](../tree/master/lib_passives)|
   
 
 ## S?
@@ -1412,6 +1421,7 @@ Contents
 |res|R?|*|Resistor|[lib_passives](../tree/master/lib_passives)|
 |res|F?|*|Resistor|[lib_passives](../tree/master/lib_passives)|
 |res|R?|*|Resistor|[lib_passives](../tree/master/lib_passives)|
+|res_array4|RN?|*|Resistor network|[lib_passives](../tree/master/lib_passives)|
 |rotaryswitch_hex|S?|HEX Switch|Hex rotary switch|[lib_passives](../tree/master/lib_passives)|
 |testpoint|TP?|?|Test point|[lib_passives](../tree/master/lib_passives)|
   
@@ -2490,6 +2500,7 @@ Contents
 |res|F?|*|Resistor|[lib_passives](../tree/master/lib_passives)|
 |res|R?|*|Resistor|[lib_passives](../tree/master/lib_passives)|
 |ind|L?|*|Inductor|[lib_passives](../tree/master/lib_passives)|
+|res_array4|RN?|*|Resistor network|[lib_passives](../tree/master/lib_passives)|
 |cap|C?|*|Capacitor|[lib_passives](../tree/master/lib_passives)|
 |_nfet|Q?|*|N-channel MOSFET|[lib_rohm](../tree/master/lib_rohm)|
 |_pfet|Q?|*|P-channel MOSFET|[lib_rohm](../tree/master/lib_rohm)|
