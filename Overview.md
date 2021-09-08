@@ -128,10 +128,14 @@ Contents
 |id|designator|Comment|description|library|
 | :---: | :---: | :---: | :---: | :---: |
 |diode|D?|=Vz|Zener diode|[lib_actives](../tree/master/lib_actives)|
+|diode|D?|*|Shottky diode|[lib_actives](../tree/master/lib_actives)|
 |diode|D?|*|Diode|[lib_actives](../tree/master/lib_actives)|
 |diode|D?|DFLS2100|2.0A HIGH VOLTAGE SCHOTTKY BARRIER RECTIFIER|[lib_diodesinc](../tree/master/lib_diodesinc)|
-|diode_dual_ca|D?|BAS40-4|Diode dual series|[lib_actives](../tree/master/lib_actives)|
+|diode_dual_ca|D?|*|Schottky diode Common Anode|[lib_actives](../tree/master/lib_actives)|
 |diode_dual_ca|D?|BAS40-6|Diode Common Anode|[lib_actives](../tree/master/lib_actives)|
+|diode_dual_ca|D?|BAS40-4|Schottky diode dual series|[lib_actives](../tree/master/lib_actives)|
+|diode_dual_ca|D?|BAS40-4|Diode dual series|[lib_actives](../tree/master/lib_actives)|
+|diode_dual_cc|D?|*|Schottky diode Common Cathode|[lib_actives](../tree/master/lib_actives)|
 |diode_dual_cc|D?|BAS40-5|Diode Common Cathode|[lib_actives](../tree/master/lib_actives)|
 |esda25w|D?|ESDA25W|TRANSIL array for data protection|[lib_st](../tree/master/lib_st)|
 |led|D?|*|LED|[lib_actives](../tree/master/lib_actives)|
@@ -1009,9 +1013,13 @@ Contents
 |id|designator|Comment|description|library|
 | :---: | :---: | :---: | :---: | :---: |
 |diode|D?|=Vz|Zener diode|[lib_actives](../tree/master/lib_actives)|
+|diode|D?|*|Shottky diode|[lib_actives](../tree/master/lib_actives)|
 |diode|D?|*|Diode|[lib_actives](../tree/master/lib_actives)|
-|diode_dual_ca|D?|BAS40-4|Diode dual series|[lib_actives](../tree/master/lib_actives)|
+|diode_dual_ca|D?|*|Schottky diode Common Anode|[lib_actives](../tree/master/lib_actives)|
 |diode_dual_ca|D?|BAS40-6|Diode Common Anode|[lib_actives](../tree/master/lib_actives)|
+|diode_dual_ca|D?|BAS40-4|Schottky diode dual series|[lib_actives](../tree/master/lib_actives)|
+|diode_dual_ca|D?|BAS40-4|Diode dual series|[lib_actives](../tree/master/lib_actives)|
+|diode_dual_cc|D?|*|Schottky diode Common Cathode|[lib_actives](../tree/master/lib_actives)|
 |diode_dual_cc|D?|BAS40-5|Diode Common Cathode|[lib_actives](../tree/master/lib_actives)|
 |led|D?|*|LED|[lib_actives](../tree/master/lib_actives)|
 |led_irr_ind|D?|VSMD66694|Dual Individual Infrared+red LED|[lib_actives](../tree/master/lib_actives)|
@@ -2489,6 +2497,8 @@ Contents
 |MC-ARM-STM32F100XC_D_E-SQ64|U?||ARM Cortex-M3 32-bit MCU, 512 KB Flash, 32 KB Internal RAM, 51 I/Os, 64-pin LQFP, -40 to 85 degC, Tray|[lib_st](../tree/master/lib_st)|
 |MC-ARM-STM32F100XC_D_E-SQ64|U?||ARM Cortex-M3 32-bit MCU, 384 KB Flash, 32 KB Internal RAM, 51 I/Os, 64-pin LQFP, -40 to 85 degC, Tray|[lib_st](../tree/master/lib_st)|
 |MC-ARM-STM32F100X4_6_8_B-SQ64|U?||ARM Cortex-M3 32-bit MCU, 32 KB Flash, 4 KB Internal RAM, 51 I/Os, 64-pin LQFP, -40 to 85 degC, Tray|[lib_st](../tree/master/lib_st)|
+|diode_dual_cc|D?|*|Schottky diode Common Cathode|[lib_actives](../tree/master/lib_actives)|
+|diode_dual_ca|D?|*|Schottky diode Common Anode|[lib_actives](../tree/master/lib_actives)|
 |led_rgb_ca_1|D?|*|RGB LED Common cathode|[lib_actives](../tree/master/lib_actives)|
 |led_rgb_ca|D?|*|RGB LED Common anode|[lib_actives](../tree/master/lib_actives)|
 |tran_pmos|*|*||[lib_actives](../tree/master/lib_actives)|
@@ -2497,6 +2507,7 @@ Contents
 |voltreg3|U?|*|3pin voltage regulator|[lib_actives](../tree/master/lib_actives)|
 |tran_pnp|*|*||[lib_actives](../tree/master/lib_actives)|
 |tran_npn|*|*||[lib_actives](../tree/master/lib_actives)|
+|diode|D?|*|Shottky diode|[lib_actives](../tree/master/lib_actives)|
 |diode|D?|*|Diode|[lib_actives](../tree/master/lib_actives)|
 |led|D?|*|LED|[lib_actives](../tree/master/lib_actives)|
 |inds|L?|*|Inductor|[lib_coilcraft](../tree/master/lib_coilcraft)|
@@ -2612,6 +2623,7 @@ Contents
 |adf4159|U?|ADF4159|Direct Modulation/Fast Waveform Generating, 13 GHz, Fractional-N Frequency Synthesizer|[lib_analog](../tree/master/lib_analog)|
 |adg5213|U?|ADG5213|High Voltage Latch-Up Proof, Quad SPST Switches|[lib_analog](../tree/master/lib_analog)|
 |ap22811a|U?|AP22811A|SINGLE CHANNEL POWER DISTRIBUTION LOAD SWITCH|[lib_diodesinc](../tree/master/lib_diodesinc)|
+|diode_dual_ca|D?|BAS40-4|Schottky diode dual series|[lib_actives](../tree/master/lib_actives)|
 |diode_dual_ca|D?|BAS40-4|Diode dual series|[lib_actives](../tree/master/lib_actives)|
 |diode_dual_cc|D?|BAS40-5|Diode Common Cathode|[lib_actives](../tree/master/lib_actives)|
 |diode_dual_ca|D?|BAS40-6|Diode Common Anode|[lib_actives](../tree/master/lib_actives)|
