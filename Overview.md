@@ -127,8 +127,10 @@ Contents
 
 |id|designator|Comment|description|library|
 | :---: | :---: | :---: | :---: | :---: |
+|diode|D?|=Vz|Zener diode|[lib_actives](../tree/master/lib_actives)|
 |diode|D?|*|Diode|[lib_actives](../tree/master/lib_actives)|
 |diode|D?|DFLS2100|2.0A HIGH VOLTAGE SCHOTTKY BARRIER RECTIFIER|[lib_diodesinc](../tree/master/lib_diodesinc)|
+|diode_dual_ca|D?|BAS40-4|Diode dual series|[lib_actives](../tree/master/lib_actives)|
 |diode_dual_ca|D?|BAS40-6|Diode Common Anode|[lib_actives](../tree/master/lib_actives)|
 |diode_dual_cc|D?|BAS40-5|Diode Common Cathode|[lib_actives](../tree/master/lib_actives)|
 |esda25w|D?|ESDA25W|TRANSIL array for data protection|[lib_st](../tree/master/lib_st)|
@@ -1002,7 +1004,9 @@ Contents
 
 |id|designator|Comment|description|library|
 | :---: | :---: | :---: | :---: | :---: |
+|diode|D?|=Vz|Zener diode|[lib_actives](../tree/master/lib_actives)|
 |diode|D?|*|Diode|[lib_actives](../tree/master/lib_actives)|
+|diode_dual_ca|D?|BAS40-4|Diode dual series|[lib_actives](../tree/master/lib_actives)|
 |diode_dual_ca|D?|BAS40-6|Diode Common Anode|[lib_actives](../tree/master/lib_actives)|
 |diode_dual_cc|D?|BAS40-5|Diode Common Cathode|[lib_actives](../tree/master/lib_actives)|
 |led|D?|*|LED|[lib_actives](../tree/master/lib_actives)|
@@ -2590,6 +2594,7 @@ Contents
 |EPC2021|Q?|=MFGPN|80V 60A 2.5mE|[lib_epc](../tree/master/lib_epc)|
 |EPC2020|Q?|=MFGPN|60V 60A 2.2mE|[lib_epc](../tree/master/lib_epc)|
 |EPC2019|Q?|=MFGPN|200V 9A 43mE|[lib_epc](../tree/master/lib_epc)|
+|diode|D?|=Vz|Zener diode|[lib_actives](../tree/master/lib_actives)|
 |GS66516B|Q?|=value|GAN TRANS E-MODE 650V 60A BOT SIDE COOL|[lib_gansystems](../tree/master/lib_gansystems)|
 |testpoint|TP?|?|Test point|[lib_passives](../tree/master/lib_passives)|
 |acs70331|U?|ACS70331|High Sensitivity, 1 MHz, GMR-Based Current Sensor IC in Space-Saving Low Resistance QFN package|[lib_allegro](../tree/master/lib_allegro)|
@@ -2599,6 +2604,7 @@ Contents
 |adf4159|U?|ADF4159|Direct Modulation/Fast Waveform Generating, 13 GHz, Fractional-N Frequency Synthesizer|[lib_analog](../tree/master/lib_analog)|
 |adg5213|U?|ADG5213|High Voltage Latch-Up Proof, Quad SPST Switches|[lib_analog](../tree/master/lib_analog)|
 |ap22811a|U?|AP22811A|SINGLE CHANNEL POWER DISTRIBUTION LOAD SWITCH|[lib_diodesinc](../tree/master/lib_diodesinc)|
+|diode_dual_ca|D?|BAS40-4|Diode dual series|[lib_actives](../tree/master/lib_actives)|
 |diode_dual_cc|D?|BAS40-5|Diode Common Cathode|[lib_actives](../tree/master/lib_actives)|
 |diode_dual_ca|D?|BAS40-6|Diode Common Anode|[lib_actives](../tree/master/lib_actives)|
 |bno055|U?|BNO055|Intelligent 9-axis absolute orientation sensor|[lib_bosch](../tree/master/lib_bosch)|
