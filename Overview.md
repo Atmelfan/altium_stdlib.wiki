@@ -357,6 +357,7 @@ Contents
 |_nfet|Q?|*|N-channel MOSFET|[lib_vishay](../tree/master/lib_vishay)|
 |_pfet|Q?|*|P-channel MOSFET|[lib_diodesinc](../tree/master/lib_diodesinc)|
 |_pfet|Q?|*|P-channel MOSFET|[lib_rohm](../tree/master/lib_rohm)|
+|csd87312q3e|Q?|CSD87312Q3E|Dual 30-V N-Channel NexFET� Power MOSFETs|[lib_ti](../tree/master/lib_ti)|
 |dmg1013uw|Q?|DMG1013UW|P-CHANNEL ENHANCEM ENT MODE MOSFET|[lib_diodesinc](../tree/master/lib_diodesinc)|
 |dmn26d0ut|Q?|DMN26D0UT|N-channel MOSFET|[lib_diodesinc](../tree/master/lib_diodesinc)|
 |epc2030|Q?|EPC2010|GaN Enhancement Mode Power Transistor|[lib_epc](../tree/master/lib_epc)|
@@ -915,6 +916,7 @@ Contents
 |adg5213|U?|ADG5213|High Voltage Latch-Up Proof, Quad SPST Switches|[lib_analog](../tree/master/lib_analog)|
 |ap22811a|U?|AP22811A|SINGLE CHANNEL POWER DISTRIBUTION LOAD SWITCH|[lib_diodesinc](../tree/master/lib_diodesinc)|
 |bno055|U?|BNO055|Intelligent 9-axis absolute orientation sensor|[lib_bosch](../tree/master/lib_bosch)|
+|bq24715|U?|BQ24715|2-3 Cell NVDC-1 Battery Charger Controller with Ultra-Fast Transient Response and High Light-Load Efficiency|[lib_ti](../tree/master/lib_ti)|
 |bq25703a|U?|BQ25703A|I2C Multi-Chemistry Battery Buck-Boost Charge Controller With System Power Monitor and Processor Hot Monitor|[lib_ti](../tree/master/lib_ti)|
 |bq2960xx|U?|BQ2960XX|BQ296xxx Overvoltage Protection for 2-Series, 3-Series, and 4-Series Cell Li-Ion Batteries with Regulated Output Supply|[lib_ti](../tree/master/lib_ti)|
 |bq2961xx|U?|BQ2961XX|BQ296xxx Overvoltage Protection for 2-Series, 3-Series, and 4-Series Cell Li-Ion Batteries with Regulated Output Supply|[lib_ti](../tree/master/lib_ti)|
@@ -969,6 +971,7 @@ Contents
 |stusb4500qtr|U?|STUSB4500|Standalone USB PD sink controller with short-to-VBUS protections|[lib_st](../tree/master/lib_st)|
 |tca9543a|U?|TCA9543A|Low Voltage 2-Channel I2C Bus Switch With Interrupt Logic And Reset|[lib_ti](../tree/master/lib_ti)|
 |tle493d-w2b6|U?|TLE493-W2B6|Low Power 3D Hall Sensor with I2C Interface and Wake Up Function|[lib_infineon](../tree/master/lib_infineon)|
+|tlv740xxpdbvr|U?|TLV740xxPDBVR|300-mA, Low-Dropout Regulator With Foldback Current Limit|[lib_ti](../tree/master/lib_ti)|
 |tmp464rgt|U?|TMP464|High-Accuracy 5-Channel (4-Remote and 1-Local) Temperature Sensor|[lib_ti](../tree/master/lib_ti)|
 |tmp512|U?|TMP512|Temperature and Power Supply System Monitors|[lib_ti](../tree/master/lib_ti)|
 |tps1h100-q1|U?|TPS1H100-Q1|TPS1H100-Q1 40-V, 100-mO Single-Channel Smart High-Side Power Switch|[lib_ti](../tree/master/lib_ti)|
@@ -976,6 +979,7 @@ Contents
 |tps2065dbv|U?|TPS2065DBV|CURRENT-LIMITED,POWER-DISTRIBUTIONSWITCHES|[lib_ti](../tree/master/lib_ti)|
 |tps24720rgt|U?|TPS24720|TPS24720 2.5-V to 18-V High-Efficiency Adjustable Power-Limiting Hot-Swap Controller With Current Monitor and Overvoltage Protection|[lib_ti](../tree/master/lib_ti)|
 |tps28225-q1|U?|TPS28225-Q1|High-Frequency 4-A Sink Synchronous MOSFET Drivers|[lib_ti](../tree/master/lib_ti)|
+|tps3711|U?|TPS3711|36-V Voltage Detector|[lib_ti](../tree/master/lib_ti)|
 |tps54521|U?|TPS54521|4.5V to 17V Input, 5A Synchronous Step Down Converter|[lib_ti](../tree/master/lib_ti)|
 |tps54824rnv|U?|TPS54824|TPS54824 4.5-V to 17-V (19-V Maximum) Input, 8-A Synchronous SWIFT Step-Down Converter|[lib_ti](../tree/master/lib_ti)|
 |tps56120x|U?|tps56120x|4.5-V to 17-V Input, 1-A Synchronous  Step-Down  Voltage  Regulator  in 6-Pin  SOT-23|[lib_ti](../tree/master/lib_ti)|
@@ -1956,9 +1960,11 @@ Contents
 
 |id|designator|Comment|description|library|
 | :---: | :---: | :---: | :---: | :---: |
+|bq24715|U?|BQ24715|2-3 Cell NVDC-1 Battery Charger Controller with Ultra-Fast Transient Response and High Light-Load Efficiency|[lib_ti](../tree/master/lib_ti)|
 |bq25703a|U?|BQ25703A|I2C Multi-Chemistry Battery Buck-Boost Charge Controller With System Power Monitor and Processor Hot Monitor|[lib_ti](../tree/master/lib_ti)|
 |bq2960xx|U?|BQ2960XX|BQ296xxx Overvoltage Protection for 2-Series, 3-Series, and 4-Series Cell Li-Ion Batteries with Regulated Output Supply|[lib_ti](../tree/master/lib_ti)|
 |bq2961xx|U?|BQ2961XX|BQ296xxx Overvoltage Protection for 2-Series, 3-Series, and 4-Series Cell Li-Ion Batteries with Regulated Output Supply|[lib_ti](../tree/master/lib_ti)|
+|csd87312q3e|Q?|CSD87312Q3E|Dual 30-V N-Channel NexFET� Power MOSFETs|[lib_ti](../tree/master/lib_ti)|
 |csd87588n|U?|CSD87588N|Synchronous Buck NexFET� Power Block II|[lib_ti](../tree/master/lib_ti)|
 |drv8833rty|U?|DRV8833RTY|Dual H-Bridge Motor Driver|[lib_ti](../tree/master/lib_ti)|
 |drv8835|U?|DRV8835|Dual Low-VoltageH-BridgeIC|[lib_ti](../tree/master/lib_ti)|
@@ -1979,6 +1985,7 @@ Contents
 |sn74lv4t125|U?|74LV4T125A|Quadruple Bus Buffer Gates With 3-State Outputs|[lib_ti](../tree/master/lib_ti)|
 |sn74lvc1t45|U?|SN74LVC1T45|Single-Bit Dual-Supply Bus Transceiver With Configurable Voltage Translation and 3-State Outputs|[lib_ti](../tree/master/lib_ti)|
 |tca9543a|U?|TCA9543A|Low Voltage 2-Channel I2C Bus Switch With Interrupt Logic And Reset|[lib_ti](../tree/master/lib_ti)|
+|tlv740xxpdbvr|U?|TLV740xxPDBVR|300-mA, Low-Dropout Regulator With Foldback Current Limit|[lib_ti](../tree/master/lib_ti)|
 |tmp464rgt|U?|TMP464|High-Accuracy 5-Channel (4-Remote and 1-Local) Temperature Sensor|[lib_ti](../tree/master/lib_ti)|
 |tmp512|U?|TMP512|Temperature and Power Supply System Monitors|[lib_ti](../tree/master/lib_ti)|
 |tpd4e02b04d|D?|TPD4E02B04DQAR|4-Channel ESD Protection Diode for USB Type-C and HDMI 2.0|[lib_ti](../tree/master/lib_ti)|
@@ -1987,6 +1994,7 @@ Contents
 |tps2065dbv|U?|TPS2065DBV|CURRENT-LIMITED,POWER-DISTRIBUTIONSWITCHES|[lib_ti](../tree/master/lib_ti)|
 |tps24720rgt|U?|TPS24720|TPS24720 2.5-V to 18-V High-Efficiency Adjustable Power-Limiting Hot-Swap Controller With Current Monitor and Overvoltage Protection|[lib_ti](../tree/master/lib_ti)|
 |tps28225-q1|U?|TPS28225-Q1|High-Frequency 4-A Sink Synchronous MOSFET Drivers|[lib_ti](../tree/master/lib_ti)|
+|tps3711|U?|TPS3711|36-V Voltage Detector|[lib_ti](../tree/master/lib_ti)|
 |tps54521|U?|TPS54521|4.5V to 17V Input, 5A Synchronous Step Down Converter|[lib_ti](../tree/master/lib_ti)|
 |tps54824rnv|U?|TPS54824|TPS54824 4.5-V to 17-V (19-V Maximum) Input, 8-A Synchronous SWIFT Step-Down Converter|[lib_ti](../tree/master/lib_ti)|
 |tps56120x|U?|tps56120x|4.5-V to 17-V Input, 1-A Synchronous  Step-Down  Voltage  Regulator  in 6-Pin  SOT-23|[lib_ti](../tree/master/lib_ti)|
@@ -2608,10 +2616,12 @@ Contents
 |diode_dual_cc|D?|BAS40-5|Diode Common Cathode|[lib_actives](../tree/master/lib_actives)|
 |diode_dual_ca|D?|BAS40-6|Diode Common Anode|[lib_actives](../tree/master/lib_actives)|
 |bno055|U?|BNO055|Intelligent 9-axis absolute orientation sensor|[lib_bosch](../tree/master/lib_bosch)|
+|bq24715|U?|BQ24715|2-3 Cell NVDC-1 Battery Charger Controller with Ultra-Fast Transient Response and High Light-Load Efficiency|[lib_ti](../tree/master/lib_ti)|
 |bq25703a|U?|BQ25703A|I2C Multi-Chemistry Battery Buck-Boost Charge Controller With System Power Monitor and Processor Hot Monitor|[lib_ti](../tree/master/lib_ti)|
 |bq2960xx|U?|BQ2960XX|BQ296xxx Overvoltage Protection for 2-Series, 3-Series, and 4-Series Cell Li-Ion Batteries with Regulated Output Supply|[lib_ti](../tree/master/lib_ti)|
 |bq2961xx|U?|BQ2961XX|BQ296xxx Overvoltage Protection for 2-Series, 3-Series, and 4-Series Cell Li-Ion Batteries with Regulated Output Supply|[lib_ti](../tree/master/lib_ti)|
 |cms-15113-078s|LS?|CMS-15113-078S|Speakers & Transducers 0.7W 8ohm 700Hz 15x11mm SpringContct|[lib_cui](../tree/master/lib_cui)|
+|csd87312q3e|Q?|CSD87312Q3E|Dual 30-V N-Channel NexFET� Power MOSFETs|[lib_ti](../tree/master/lib_ti)|
 |csd87588n|U?|CSD87588N|Synchronous Buck NexFET� Power Block II|[lib_ti](../tree/master/lib_ti)|
 |cx90m-16p|J?|CX90M-16P|USB - C USB 2.0 OTG Receptacle Connector|[lib_hirose](../tree/master/lib_hirose)|
 |diode|D?|DFLS2100|2.0A HIGH VOLTAGE SCHOTTKY BARRIER RECTIFIER|[lib_diodesinc](../tree/master/lib_diodesinc)|
@@ -2738,6 +2748,7 @@ Contents
 |sir158dp|Q?|SiR158DP|N-Channel 30 V (D-S) MOSFET|[lib_vishay](../tree/master/lib_vishay)|
 |tca9543a|U?|TCA9543A|Low Voltage 2-Channel I2C Bus Switch With Interrupt Logic And Reset|[lib_ti](../tree/master/lib_ti)|
 |tle493d-w2b6|U?|TLE493-W2B6|Low Power 3D Hall Sensor with I2C Interface and Wake Up Function|[lib_infineon](../tree/master/lib_infineon)|
+|tlv740xxpdbvr|U?|TLV740xxPDBVR|300-mA, Low-Dropout Regulator With Foldback Current Limit|[lib_ti](../tree/master/lib_ti)|
 |tmp464rgt|U?|TMP464|High-Accuracy 5-Channel (4-Remote and 1-Local) Temperature Sensor|[lib_ti](../tree/master/lib_ti)|
 |tmp512|U?|TMP512|Temperature and Power Supply System Monitors|[lib_ti](../tree/master/lib_ti)|
 |tpd4e02b04d|D?|TPD4E02B04DQAR|4-Channel ESD Protection Diode for USB Type-C and HDMI 2.0|[lib_ti](../tree/master/lib_ti)|
@@ -2746,6 +2757,7 @@ Contents
 |tps2065dbv|U?|TPS2065DBV|CURRENT-LIMITED,POWER-DISTRIBUTIONSWITCHES|[lib_ti](../tree/master/lib_ti)|
 |tps24720rgt|U?|TPS24720|TPS24720 2.5-V to 18-V High-Efficiency Adjustable Power-Limiting Hot-Swap Controller With Current Monitor and Overvoltage Protection|[lib_ti](../tree/master/lib_ti)|
 |tps28225-q1|U?|TPS28225-Q1|High-Frequency 4-A Sink Synchronous MOSFET Drivers|[lib_ti](../tree/master/lib_ti)|
+|tps3711|U?|TPS3711|36-V Voltage Detector|[lib_ti](../tree/master/lib_ti)|
 |tps54521|U?|TPS54521|4.5V to 17V Input, 5A Synchronous Step Down Converter|[lib_ti](../tree/master/lib_ti)|
 |tps54824rnv|U?|TPS54824|TPS54824 4.5-V to 17-V (19-V Maximum) Input, 8-A Synchronous SWIFT Step-Down Converter|[lib_ti](../tree/master/lib_ti)|
 |tps62740dssr|U?|TPS62740DSSR|TPS6274x 360nA IQ Step Down Converter For Low Power Applications|[lib_ti](../tree/master/lib_ti)|
