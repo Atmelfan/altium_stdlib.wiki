@@ -239,6 +239,7 @@ Contents
 |pulse_km|L?|PE-54036NL|High Current torodial Inductor|[lib_pulse](../tree/master/lib_pulse)|
 |pulse_km_1|L?|PE-54036NL|High Current torodial Inductor|[lib_pulse](../tree/master/lib_pulse)|
 |ser20xx|L?|SER20xx|Shielded Power Inductor|[lib_coilcraft](../tree/master/lib_coilcraft)|
+|srn8040ta|L?|SRN8040TA-4R7||[lib_bourns](../tree/master/lib_bourns)|
 |srr1260|L?|SRR1260||[lib_bourns](../tree/master/lib_bourns)|
 |srr4028|L?|SRR4028||[lib_bourns](../tree/master/lib_bourns)|
   
@@ -370,6 +371,8 @@ Contents
 |mmbt3904lt1g|Q?|MMBT3904LT1G|NPN General Purpose Transistor|[lib_onsemi](../tree/master/lib_onsemi)|
 |mmbt3906lt1g|Q?|MMBT3906LT1G|PNP General Purpose Transistor|[lib_onsemi](../tree/master/lib_onsemi)|
 |ntr4003n|Q?|NTR4003N|N-channel Mosfet|[lib_onsemi](../tree/master/lib_onsemi)|
+|rq3e100bn|Q?|RQ3E100BN|Nch 30V 21A Power MOSFET |[lib_rohm](../tree/master/lib_rohm)|
+|rq3e120at|Q?|RQ3E120AT|Pch -30V -39A Power MOSFET|[lib_rohm](../tree/master/lib_rohm)|
 |ru1j002yn|Q?|RU1J002YN|N-channel 50V 200mA Small signal MOSFET|[lib_rohm](../tree/master/lib_rohm)|
 |si3493ddv|Q?|Si3493DDV|P-Channel 20 V (D-S) MOSFET|[lib_vishay](../tree/master/lib_vishay)|
 |si7149adp|Q?|Si7149ADP|P-Channel 30 V (D-S) MOSFET|[lib_vishay](../tree/master/lib_vishay)|
@@ -1101,6 +1104,7 @@ Contents
 
 |id|designator|Comment|description|library|
 | :---: | :---: | :---: | :---: | :---: |
+|srn8040ta|L?|SRN8040TA-4R7||[lib_bourns](../tree/master/lib_bourns)|
 |srr1260|L?|SRR1260||[lib_bourns](../tree/master/lib_bourns)|
 |srr4028|L?|SRR4028||[lib_bourns](../tree/master/lib_bourns)|
   
@@ -1481,6 +1485,8 @@ Contents
 | :---: | :---: | :---: | :---: | :---: |
 |_nfet|Q?|*|N-channel MOSFET|[lib_rohm](../tree/master/lib_rohm)|
 |_pfet|Q?|*|P-channel MOSFET|[lib_rohm](../tree/master/lib_rohm)|
+|rq3e100bn|Q?|RQ3E100BN|Nch 30V 21A Power MOSFET |[lib_rohm](../tree/master/lib_rohm)|
+|rq3e120at|Q?|RQ3E120AT|Pch -30V -39A Power MOSFET|[lib_rohm](../tree/master/lib_rohm)|
 |ru1j002yn|Q?|RU1J002YN|N-channel 50V 200mA Small signal MOSFET|[lib_rohm](../tree/master/lib_rohm)|
   
 
@@ -2525,8 +2531,8 @@ Contents
 |ind|L?|*|Inductor|[lib_passives](../tree/master/lib_passives)|
 |res_array4|RN?|*|Resistor network|[lib_passives](../tree/master/lib_passives)|
 |cap|C?|*|Capacitor|[lib_passives](../tree/master/lib_passives)|
-|_nfet|Q?|*|N-channel MOSFET|[lib_rohm](../tree/master/lib_rohm)|
 |_pfet|Q?|*|P-channel MOSFET|[lib_rohm](../tree/master/lib_rohm)|
+|_nfet|Q?|*|N-channel MOSFET|[lib_rohm](../tree/master/lib_rohm)|
 |slide_dpdt|SW?|*|DPDT|[lib_switches](../tree/master/lib_switches)|
 |vishay_ir_reciever|U?|*||[lib_vishay](../tree/master/lib_vishay)|
 |thjp2512ast1|TW?|*|ThermaWick Thermal Jumper Surface Mount Chip|[lib_vishay](../tree/master/lib_vishay)|
@@ -2727,6 +2733,8 @@ Contents
 |PE-54038NL|L?|PE-54038NL|High Current torodial Inductor|[lib_pulse](../tree/master/lib_pulse)|
 |PE-54040NL|L?|PE-54040NL|High Current torodial Inductor|[lib_pulse](../tree/master/lib_pulse)|
 |qre1113|RFX?|QRE1113|Miniature Reflective Object Sensor|[lib_onsemi](../tree/master/lib_onsemi)|
+|rq3e100bn|Q?|RQ3E100BN|Nch 30V 21A Power MOSFET |[lib_rohm](../tree/master/lib_rohm)|
+|rq3e120at|Q?|RQ3E120AT|Pch -30V -39A Power MOSFET|[lib_rohm](../tree/master/lib_rohm)|
 |ru1j002yn|Q?|RU1J002YN|N-channel 50V 200mA Small signal MOSFET|[lib_rohm](../tree/master/lib_rohm)|
 |raspicm2|J?|Raspberry CM2||[lib_raspberry](../tree/master/lib_raspberry)|
 |raspberry_2x20_con|U?|Raspberry PI|Raspberry PI 2x20 connector|[lib_raspberry](../tree/master/lib_raspberry)|
@@ -2747,6 +2755,7 @@ Contents
 |SQP500JB-1R1|R?|SQP500JB-1R1|Axial lead Type Cement resistor|[lib_yageo](../tree/master/lib_yageo)|
 |SQP500JB-3R3|R?|SQP500JB-3R3|Axial lead Type Cement resistor|[lib_yageo](../tree/master/lib_yageo)|
 |SQP500JB-6R8|R?|SQP500JB-6R8|Axial lead Type Cement resistor|[lib_yageo](../tree/master/lib_yageo)|
+|srn8040ta|L?|SRN8040TA-4R7||[lib_bourns](../tree/master/lib_bourns)|
 |srr1260|L?|SRR1260||[lib_bourns](../tree/master/lib_bourns)|
 |srr4028|L?|SRR4028||[lib_bourns](../tree/master/lib_bourns)|
 |ssm3J15fu,lf|Q?|SSM3J15FU,LF|Field Effect Transistor Silicon P Channel MOS Type|[lib_toshiba](../tree/master/lib_toshiba)|
