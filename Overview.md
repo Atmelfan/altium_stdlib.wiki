@@ -63,6 +63,7 @@ Contents
 	* [lib_jst](#lib_jst)
 	* [lib_keystone](#lib_keystone)
 	* [lib_lattice](#lib_lattice)
+	* [lib_linearsystems](#lib_linearsystems)
 	* [lib_lineartech](#lib_lineartech)
 	* [lib_maxim](#lib_maxim)
 	* [lib_mechanical](#lib_mechanical)
@@ -145,6 +146,7 @@ Contents
 |led_rgb_ca_1|D?|*|RGB LED Common cathode|[lib_actives](../tree/master/lib_actives)|
 |nsr0620p2t5g|D?|NSR0620P2T5G|500 mA, 20 V, Schottky Barrier Diode|[lib_onsemi](../tree/master/lib_onsemi)|
 |nts12100emfs|D?|NTS12100EMFS|Very Low LeakageTrench-based SchottkyRectifier|[lib_onsemi](../tree/master/lib_onsemi)|
+|sstdpadx|D?|SSTDPADxx|MONOLITHIC DUAL PICO AMPERE DIODES|[lib_linearsystems](../tree/master/lib_linearsystems)|
 |tpd4e02b04d|D?|TPD4E02B04DQAR|4-Channel ESD Protection Diode for USB Type-C and HDMI 2.0|[lib_ti](../tree/master/lib_ti)|
 |xmlctw|D?|XMLCTW||[lib_cree](../tree/master/lib_cree)|
   
@@ -377,6 +379,9 @@ Contents
 |epc2030|Q?|EPC2010|GaN Enhancement Mode Power Transistor|[lib_epc](../tree/master/lib_epc)|
 |irfh3702|Q?|IRFH3702|HEXFET Power MOSFET|[lib_infineon](../tree/master/lib_infineon)|
 |irfhm9331|Q?|IRFHM9331|HEXFET Power MOSFET|[lib_infineon](../tree/master/lib_infineon)|
+|lsk170|Q?|LSK170|High Input Impedance, Ultra-Low Noise, Single N-Channel JFET|[lib_linearsystems](../tree/master/lib_linearsystems)|
+|lsk389|Q?|LSK389A|Ultra Low Noise Monolithic Dual N-Channel JFET Amplifier|[lib_linearsystems](../tree/master/lib_linearsystems)|
+|lsk489|Q?|LSK489A|LOW NOISE LOW CAPACITANCE MONOLITHIC DUAL N-CHANNEL JFET AMPLIFIER|[lib_linearsystems](../tree/master/lib_linearsystems)|
 |mmbt3904lt1g|Q?|MMBT3904LT1G|NPN General Purpose Transistor|[lib_onsemi](../tree/master/lib_onsemi)|
 |mmbt3906lt1g|Q?|MMBT3906LT1G|PNP General Purpose Transistor|[lib_onsemi](../tree/master/lib_onsemi)|
 |ntr4003n|Q?|NTR4003N|N-channel Mosfet|[lib_onsemi](../tree/master/lib_onsemi)|
@@ -387,6 +392,7 @@ Contents
 |si7149adp|Q?|Si7149ADP|P-Channel 30 V (D-S) MOSFET|[lib_vishay](../tree/master/lib_vishay)|
 |sir158dp|Q?|SiR158DP|N-Channel 30 V (D-S) MOSFET|[lib_vishay](../tree/master/lib_vishay)|
 |ssm3J15fu,lf|Q?|SSM3J15FU,LF|Field Effect Transistor Silicon P Channel MOS Type|[lib_toshiba](../tree/master/lib_toshiba)|
+|sst439x|Q?|SST439x|SINGLE N-CHANNEL JFET SWITCH|[lib_linearsystems](../tree/master/lib_linearsystems)|
   
 
 ## R?
@@ -1338,6 +1344,18 @@ Contents
 | :---: | :---: | :---: | :---: | :---: |
 |ice40up5k-sg48|U?|iCE40UP5K|iCE40 UltraPlus family from Lattice Semiconductor is  an ultra-low power FPGA and sensor manager  designed for ultra - low power mobile a pplications, such  as smartphones, tablets and hand-held devices.|[lib_lattice](../tree/master/lib_lattice)|
 |ice40up5k-wlscp30|U?|iCE40UP5K-UWG30|iCE40 UltraPlus family from Lattice Semiconductor is an ultra-low power FPGA and sensor manager.|[lib_lattice](../tree/master/lib_lattice)|
+  
+
+## lib_linearsystems
+  
+
+|id|designator|Comment|description|library|
+| :---: | :---: | :---: | :---: | :---: |
+|lsk170|Q?|LSK170|High Input Impedance, Ultra-Low Noise, Single N-Channel JFET|[lib_linearsystems](../tree/master/lib_linearsystems)|
+|lsk389|Q?|LSK389A|Ultra Low Noise Monolithic Dual N-Channel JFET Amplifier|[lib_linearsystems](../tree/master/lib_linearsystems)|
+|lsk489|Q?|LSK489A|LOW NOISE LOW CAPACITANCE MONOLITHIC DUAL N-CHANNEL JFET AMPLIFIER|[lib_linearsystems](../tree/master/lib_linearsystems)|
+|sst439x|Q?|SST439x|SINGLE N-CHANNEL JFET SWITCH|[lib_linearsystems](../tree/master/lib_linearsystems)|
+|sstdpadx|D?|SSTDPADxx|MONOLITHIC DUAL PICO AMPERE DIODES|[lib_linearsystems](../tree/master/lib_linearsystems)|
   
 
 ## lib_lineartech
@@ -2714,6 +2732,9 @@ Contents
 |lm5050-1|U?|LM505-1|High-Side OR-ing FET Controller|[lib_ti](../tree/master/lib_ti)|
 |lm5069|U?|LM5069|Positive High-Voltage Hot Swap and In-Rush Current Controller With Power Limiting|[lib_ti](../tree/master/lib_ti)|
 |lmg1205|U?|LMG1205|80-V, 1.2-A to 5-A, Half Bridge GaN Driver with Integrated Bootstrap Diode|[lib_ti](../tree/master/lib_ti)|
+|lsk170|Q?|LSK170|High Input Impedance, Ultra-Low Noise, Single N-Channel JFET|[lib_linearsystems](../tree/master/lib_linearsystems)|
+|lsk389|Q?|LSK389A|Ultra Low Noise Monolithic Dual N-Channel JFET Amplifier|[lib_linearsystems](../tree/master/lib_linearsystems)|
+|lsk489|Q?|LSK489A|LOW NOISE LOW CAPACITANCE MONOLITHIC DUAL N-CHANNEL JFET AMPLIFIER|[lib_linearsystems](../tree/master/lib_linearsystems)|
 |lsm6dsmtr|U?|LSM6DSMTR|6DOF IMU acc+gyro|[lib_st](../tree/master/lib_st)|
 |lt6018|U?|LT6018|33V, Ultralow Noise, Precision Op Amp|[lib_lineartech](../tree/master/lib_lineartech)|
 |ltc2850|U?|LTC2850|3.3V 20Mbps RS485/RS422 Transceivers|[lib_lineartech](../tree/master/lib_lineartech)|
@@ -2771,6 +2792,8 @@ Contents
 |srr4028|L?|SRR4028||[lib_bourns](../tree/master/lib_bourns)|
 |ssm3J15fu,lf|Q?|SSM3J15FU,LF|Field Effect Transistor Silicon P Channel MOS Type|[lib_toshiba](../tree/master/lib_toshiba)|
 |ssm6l61nulf|U?|SSM6L61NU,LF|2 MOSFET in one package. 1 NMOS and one PMOS.|[lib_toshiba](../tree/master/lib_toshiba)|
+|sst439x|Q?|SST439x|SINGLE N-CHANNEL JFET SWITCH|[lib_linearsystems](../tree/master/lib_linearsystems)|
+|sstdpadx|D?|SSTDPADxx|MONOLITHIC DUAL PICO AMPERE DIODES|[lib_linearsystems](../tree/master/lib_linearsystems)|
 |stm32l011f4u|U?|STM32L011F4||[lib_st](../tree/master/lib_st)|
 |stm32l082kbu6|U?|STM32L082KBU6|Ultra-low-power 32-bit MCU Arm-based Cortex-M0+, up to 192KB Flash, 20KB SRAM, 6KB EEPROM, USB, ADC, DACs, AES|[lib_st](../tree/master/lib_st)|
 |stusb4500qtr|U?|STUSB4500|Standalone USB PD sink controller with short-to-VBUS protections|[lib_st](../tree/master/lib_st)|
