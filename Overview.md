@@ -17,6 +17,7 @@ Contents
 	* [FB?](#fb)
 	* [FD?](#fd)
 	* [GPA-ID](#gpa-id)
+	* [GUARD?](#guard)
 	* [J?](#j)
 	* [L?](#l)
 	* [LS?](#ls)
@@ -180,6 +181,14 @@ Contents
 |gpa_id|GPA-ID|GPA-***-***|GPA ID tag|[lib_gpa](../tree/master/lib_gpa)|
   
 
+## GUARD?
+  
+
+|id|designator|Comment|description|library|
+| :---: | :---: | :---: | :---: | :---: |
+|net_guard|GUARD?|*|Net guard, splits a net into guard net which can be labeled.|[lib_passives](../tree/master/lib_passives)|
+  
+
 ## J?
   
 
@@ -239,7 +248,7 @@ Contents
 |pulse_km|L?|PE-54036NL|High Current torodial Inductor|[lib_pulse](../tree/master/lib_pulse)|
 |pulse_km_1|L?|PE-54036NL|High Current torodial Inductor|[lib_pulse](../tree/master/lib_pulse)|
 |ser20xx|L?|SER20xx|Shielded Power Inductor|[lib_coilcraft](../tree/master/lib_coilcraft)|
-|srn8040ta|L?|SRN8040TA-4R7||[lib_bourns](../tree/master/lib_bourns)|
+|srn8040ta|L?|SRN8040TA-4R7|Semi-shielded Power Inductors|[lib_bourns](../tree/master/lib_bourns)|
 |srr1260|L?|SRR1260||[lib_bourns](../tree/master/lib_bourns)|
 |srr4028|L?|SRR4028||[lib_bourns](../tree/master/lib_bourns)|
   
@@ -1104,7 +1113,7 @@ Contents
 
 |id|designator|Comment|description|library|
 | :---: | :---: | :---: | :---: | :---: |
-|srn8040ta|L?|SRN8040TA-4R7||[lib_bourns](../tree/master/lib_bourns)|
+|srn8040ta|L?|SRN8040TA-4R7|Semi-shielded Power Inductors|[lib_bourns](../tree/master/lib_bourns)|
 |srr1260|L?|SRR1260||[lib_bourns](../tree/master/lib_bourns)|
 |srr4028|L?|SRR4028||[lib_bourns](../tree/master/lib_bourns)|
   
@@ -1436,6 +1445,7 @@ Contents
 |ferrite|FB?|*|Inductor|[lib_passives](../tree/master/lib_passives)|
 |ind|L?|*|Inductor|[lib_passives](../tree/master/lib_passives)|
 |inds|L?|*|Inductor|[lib_passives](../tree/master/lib_passives)|
+|net_guard|GUARD?|*|Net guard, splits a net into guard net which can be labeled.|[lib_passives](../tree/master/lib_passives)|
 |net_tie|NT?|*||[lib_passives](../tree/master/lib_passives)|
 |pcap|C?|*|Polarized capacitor|[lib_passives](../tree/master/lib_passives)|
 |res|R?|*|Resistor|[lib_passives](../tree/master/lib_passives)|
@@ -2521,6 +2531,8 @@ Contents
 |hdr_1x2|J?|*|1x2 Header|[lib_connectors](../tree/master/lib_connectors)|
 |_pfet|Q?|*|P-channel MOSFET|[lib_diodesinc](../tree/master/lib_diodesinc)|
 |_nfet|Q?|*|N-channel MOSFET|[lib_diodesinc](../tree/master/lib_diodesinc)|
+|res_array4|RN?|*|Resistor network|[lib_passives](../tree/master/lib_passives)|
+|net_guard|GUARD?|*|Net guard, splits a net into guard net which can be labeled.|[lib_passives](../tree/master/lib_passives)|
 |net_tie|NT?|*||[lib_passives](../tree/master/lib_passives)|
 |ferrite|FB?|*|Inductor|[lib_passives](../tree/master/lib_passives)|
 |res|R?|*|Resistor|[lib_passives](../tree/master/lib_passives)|
@@ -2529,7 +2541,6 @@ Contents
 |res|F?|*|Resistor|[lib_passives](../tree/master/lib_passives)|
 |res|R?|*|Resistor|[lib_passives](../tree/master/lib_passives)|
 |ind|L?|*|Inductor|[lib_passives](../tree/master/lib_passives)|
-|res_array4|RN?|*|Resistor network|[lib_passives](../tree/master/lib_passives)|
 |cap|C?|*|Capacitor|[lib_passives](../tree/master/lib_passives)|
 |_pfet|Q?|*|P-channel MOSFET|[lib_rohm](../tree/master/lib_rohm)|
 |_nfet|Q?|*|N-channel MOSFET|[lib_rohm](../tree/master/lib_rohm)|
@@ -2755,7 +2766,7 @@ Contents
 |SQP500JB-1R1|R?|SQP500JB-1R1|Axial lead Type Cement resistor|[lib_yageo](../tree/master/lib_yageo)|
 |SQP500JB-3R3|R?|SQP500JB-3R3|Axial lead Type Cement resistor|[lib_yageo](../tree/master/lib_yageo)|
 |SQP500JB-6R8|R?|SQP500JB-6R8|Axial lead Type Cement resistor|[lib_yageo](../tree/master/lib_yageo)|
-|srn8040ta|L?|SRN8040TA-4R7||[lib_bourns](../tree/master/lib_bourns)|
+|srn8040ta|L?|SRN8040TA-4R7|Semi-shielded Power Inductors|[lib_bourns](../tree/master/lib_bourns)|
 |srr1260|L?|SRR1260||[lib_bourns](../tree/master/lib_bourns)|
 |srr4028|L?|SRR4028||[lib_bourns](../tree/master/lib_bourns)|
 |ssm3J15fu,lf|Q?|SSM3J15FU,LF|Field Effect Transistor Silicon P Channel MOS Type|[lib_toshiba](../tree/master/lib_toshiba)|
