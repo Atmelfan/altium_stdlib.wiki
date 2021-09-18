@@ -200,6 +200,7 @@ Contents
 |2199230-4|J?|2199230-4|M.2 NGFF, M.2 Connectors, Connector Height .165 in [4.2 mm], E Keying Code, Gold, Board-to-Board, 67 Position, .5mm [.02in] Centerline|[lib_te](../tree/master/lib_te)|
 |430450617|J?|430450617|Micro-Fit 3.0 Vertical Header, 3.00mm Pitch, Dual Row, 6 Circuits, with PCB Press-fit Metal Retention Clip, Gold, Glow-Wire Capable, Black|[lib_molex](../tree/master/lib_molex)|
 |532610471|J?|532610471|1.25mm Pitch, PicoBlade PCB Header, Single Row, Right-Angle, Surface Mount, Tin (Sn) Plating, Friction Lock, 4 Circuits, Tape and Reel|[lib_molex](../tree/master/lib_molex)|
+|533980471|J?|533980471|1.25mm Pitch, PicoBlade PCB Header, Single Row, Vertical, Surface Mount, Tin (Sn) Plating, Friction Lock, 4 Circuits, Tape and Reel, 0.60mm PC Tail Length|[lib_molex](../tree/master/lib_molex)|
 |CMP-1241-00555-1|J?|54548-2271|0.5 mm Pitch Easy-On(TM) Type FPC Connector, 1.2 mm Mated Height, Right Angle, ZIF, SMT, Bottom Contact, 22 Circuits, -20 to 85 degC, ELV and RoHS Compliant, Tape and Reel|[lib_raspberry](../tree/master/lib_raspberry)|
 |cx90m-16p|J?|CX90M-16P|USB - C USB 2.0 OTG Receptacle Connector|[lib_hirose](../tree/master/lib_hirose)|
 |fh52-8s-0.5sh|J?|FH52-8S-0.5SH||[lib_hirose](../tree/master/lib_hirose)|
@@ -1407,6 +1408,7 @@ Contents
 |1054550101|J?|1054550101|USB TYPE C REC MIDDLE MOUNT TYPE|[lib_molex](../tree/master/lib_molex)|
 |430450617|J?|430450617|Micro-Fit 3.0 Vertical Header, 3.00mm Pitch, Dual Row, 6 Circuits, with PCB Press-fit Metal Retention Clip, Gold, Glow-Wire Capable, Black|[lib_molex](../tree/master/lib_molex)|
 |532610471|J?|532610471|1.25mm Pitch, PicoBlade PCB Header, Single Row, Right-Angle, Surface Mount, Tin (Sn) Plating, Friction Lock, 4 Circuits, Tape and Reel|[lib_molex](../tree/master/lib_molex)|
+|533980471|J?|533980471|1.25mm Pitch, PicoBlade PCB Header, Single Row, Vertical, Surface Mount, Tin (Sn) Plating, Friction Lock, 4 Circuits, Tape and Reel, 0.60mm PC Tail Length|[lib_molex](../tree/master/lib_molex)|
   
 
 ## lib_murata
@@ -2585,6 +2587,7 @@ Contents
 |430450617|J?|430450617|Micro-Fit 3.0 Vertical Header, 3.00mm Pitch, Dual Row, 6 Circuits, with PCB Press-fit Metal Retention Clip, Gold, Glow-Wire Capable, Black|[lib_molex](../tree/master/lib_molex)|
 |ke53|J?|53|Cylindrical Battery Contacts, Clips, Holders & Springs SMT Battery clip FOR AA|[lib_keystone](../tree/master/lib_keystone)|
 |532610471|J?|532610471|1.25mm Pitch, PicoBlade PCB Header, Single Row, Right-Angle, Surface Mount, Tin (Sn) Plating, Friction Lock, 4 Circuits, Tape and Reel|[lib_molex](../tree/master/lib_molex)|
+|533980471|J?|533980471|1.25mm Pitch, PicoBlade PCB Header, Single Row, Vertical, Surface Mount, Tin (Sn) Plating, Friction Lock, 4 Circuits, Tape and Reel, 0.60mm PC Tail Length|[lib_molex](../tree/master/lib_molex)|
 |CMP-1241-00555-1|J?|54548-2271|0.5 mm Pitch Easy-On(TM) Type FPC Connector, 1.2 mm Mated Height, Right Angle, ZIF, SMT, Bottom Contact, 22 Circuits, -20 to 85 degC, ELV and RoHS Compliant, Tape and Reel|[lib_raspberry](../tree/master/lib_raspberry)|
 |pomona_5931|T?|5931|Model 5931 Panel Mount 4mm Banana Jack For Sheathed Plugs|[lib_pomona](../tree/master/lib_pomona)|
 |tps7a0512pdbvr|U?|595-TPS7A0512PDBVR|TPS7A05 1-�A Ultralow IQ, 200-mA, Low-Dropout Regulator|[lib_ti](../tree/master/lib_ti)|
