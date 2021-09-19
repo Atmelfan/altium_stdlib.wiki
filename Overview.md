@@ -966,6 +966,7 @@ Contents
 |inmp621|U?|INMP621|Wide Dynamic Range Microphone with PDM Digital Output|[lib_invensense](../tree/master/lib_invensense)|
 |lm5050-1|U?|LM505-1|High-Side OR-ing FET Controller|[lib_ti](../tree/master/lib_ti)|
 |lm5069|U?|LM5069|Positive High-Voltage Hot Swap and In-Rush Current Controller With Power Limiting|[lib_ti](../tree/master/lib_ti)|
+|lm73100rpw|U?|LM73100RPW|2.7 - 23 V, 5.5 A Integrated Ideal Diode with Input Reverse Polarity and Overvoltage Protection|[lib_ti](../tree/master/lib_ti)|
 |lmg1205|U?|LMG1205|80-V, 1.2-A to 5-A, Half Bridge GaN Driver with Integrated Bootstrap Diode|[lib_ti](../tree/master/lib_ti)|
 |lsm6dsmtr|U?|LSM6DSMTR|6DOF IMU acc+gyro|[lib_st](../tree/master/lib_st)|
 |lt6018|U?|LT6018|33V, Ultralow Noise, Precision Op Amp|[lib_lineartech](../tree/master/lib_lineartech)|
@@ -1010,6 +1011,7 @@ Contents
 |tps65130|U?|TPS65130|TPS6513x Positive and Negative Output DC-DC Converter|[lib_ti](../tree/master/lib_ti)|
 |tps7a0512pdbvr|U?|595-TPS7A0512PDBVR|TPS7A05 1-�A Ultralow IQ, 200-mA, Low-Dropout Regulator|[lib_ti](../tree/master/lib_ti)|
 |txb0104rgy|U?|TXB0104RGY|4-Bit Bidirectional Voltage-level Translator With Automatic Direction Sensing|[lib_ti](../tree/master/lib_ti)|
+|txb0104rutr|U?|TXB0104RUTR|4-Bit Bidirectional Voltage-level Translator With Automatic Direction Sensing|[lib_ti](../tree/master/lib_ti)|
 |vishay_ir_reciever|U?|*||[lib_vishay](../tree/master/lib_vishay)|
 |voltreg3|U?|*|3pin voltage regulator|[lib_actives](../tree/master/lib_actives)|
 |voltreg5|U?|*|5pin voltage regulator|[lib_actives](../tree/master/lib_actives)|
@@ -2024,6 +2026,7 @@ Contents
 |ina3221|U?|INA3221|Triple-Channel, High-Side Measurement. Shunt and Bus Voltage Monitor with I 2 C- and SMBUS-Compatible Interface|[lib_ti](../tree/master/lib_ti)|
 |lm5050-1|U?|LM505-1|High-Side OR-ing FET Controller|[lib_ti](../tree/master/lib_ti)|
 |lm5069|U?|LM5069|Positive High-Voltage Hot Swap and In-Rush Current Controller With Power Limiting|[lib_ti](../tree/master/lib_ti)|
+|lm73100rpw|U?|LM73100RPW|2.7 - 23 V, 5.5 A Integrated Ideal Diode with Input Reverse Polarity and Overvoltage Protection|[lib_ti](../tree/master/lib_ti)|
 |lmg1205|U?|LMG1205|80-V, 1.2-A to 5-A, Half Bridge GaN Driver with Integrated Bootstrap Diode|[lib_ti](../tree/master/lib_ti)|
 |sn65hvd72|U?|SN65HVD72|3.3-V Supply RS-485 With IEC ESD Protection|[lib_ti](../tree/master/lib_ti)|
 |sn74lv4t125|U?|74LV4T125A|Quadruple Bus Buffer Gates With 3-State Outputs|[lib_ti](../tree/master/lib_ti)|
@@ -2046,6 +2049,7 @@ Contents
 |tps65130|U?|TPS65130|TPS6513x Positive and Negative Output DC-DC Converter|[lib_ti](../tree/master/lib_ti)|
 |tps7a0512pdbvr|U?|595-TPS7A0512PDBVR|TPS7A05 1-�A Ultralow IQ, 200-mA, Low-Dropout Regulator|[lib_ti](../tree/master/lib_ti)|
 |txb0104rgy|U?|TXB0104RGY|4-Bit Bidirectional Voltage-level Translator With Automatic Direction Sensing|[lib_ti](../tree/master/lib_ti)|
+|txb0104rutr|U?|TXB0104RUTR|4-Bit Bidirectional Voltage-level Translator With Automatic Direction Sensing|[lib_ti](../tree/master/lib_ti)|
   
 
 ## lib_toshiba
@@ -2734,6 +2738,7 @@ Contents
 |irfhm9331|Q?|IRFHM9331|HEXFET Power MOSFET|[lib_infineon](../tree/master/lib_infineon)|
 |lm5050-1|U?|LM505-1|High-Side OR-ing FET Controller|[lib_ti](../tree/master/lib_ti)|
 |lm5069|U?|LM5069|Positive High-Voltage Hot Swap and In-Rush Current Controller With Power Limiting|[lib_ti](../tree/master/lib_ti)|
+|lm73100rpw|U?|LM73100RPW|2.7 - 23 V, 5.5 A Integrated Ideal Diode with Input Reverse Polarity and Overvoltage Protection|[lib_ti](../tree/master/lib_ti)|
 |lmg1205|U?|LMG1205|80-V, 1.2-A to 5-A, Half Bridge GaN Driver with Integrated Bootstrap Diode|[lib_ti](../tree/master/lib_ti)|
 |lsk170|Q?|LSK170|High Input Impedance, Ultra-Low Noise, Single N-Channel JFET|[lib_linearsystems](../tree/master/lib_linearsystems)|
 |lsk389|Q?|LSK389A|Ultra Low Noise Monolithic Dual N-Channel JFET Amplifier|[lib_linearsystems](../tree/master/lib_linearsystems)|
@@ -2821,6 +2826,7 @@ Contents
 |tps62740dssr|U?|TPS62740DSSR|TPS6274x 360nA IQ Step Down Converter For Low Power Applications|[lib_ti](../tree/master/lib_ti)|
 |tps65130|U?|TPS65130|TPS6513x Positive and Negative Output DC-DC Converter|[lib_ti](../tree/master/lib_ti)|
 |txb0104rgy|U?|TXB0104RGY|4-Bit Bidirectional Voltage-level Translator With Automatic Direction Sensing|[lib_ti](../tree/master/lib_ti)|
+|txb0104rutr|U?|TXB0104RUTR|4-Bit Bidirectional Voltage-level Translator With Automatic Direction Sensing|[lib_ti](../tree/master/lib_ti)|
 |led_irr_ind|D?|VSMD66694|Dual Individual Infrared+red LED|[lib_actives](../tree/master/lib_actives)|
 |xmlctw|D?|XMLCTW||[lib_cree](../tree/master/lib_cree)|
 |xt60pt-m|P?|XT60PT-M||[lib_amass](../tree/master/lib_amass)|
