@@ -982,6 +982,7 @@ Contents
 |mic5365|U?|MIC5365/6|5pin voltage regulator|[lib_microchip](../tree/master/lib_microchip)|
 |mic5365|U?|MIC5213-X.X|Teeny� SC-70 �Cap Low-Dropout Regulator|[lib_microchip](../tree/master/lib_microchip)|
 |nc7sz38p5x|U?|NC7SZ38P5X|TinyLogic UHS 2-Input NAND Gate, Open Drain Output|[lib_onsemi](../tree/master/lib_onsemi)|
+|nc7wz07|U?|NC7WZ07|TinyLogic UHS Dual Buffer (Open-Drain Outputs)|[lib_onsemi](../tree/master/lib_onsemi)|
 |pca9633dp2|U?|PCA9633DP2|4-bit Fm+ I2C-bus LED driver|[lib_nxp](../tree/master/lib_nxp)|
 |pca9685bs|U?|PCA9685BS|16-channel, 12-bit PWM Fm+ I2C-bus LED controller|[lib_nxp](../tree/master/lib_nxp)|
 |raspberry_2x20_con|U?|Raspberry PI|Raspberry PI 2x20 connector|[lib_raspberry](../tree/master/lib_raspberry)|
@@ -1451,6 +1452,7 @@ Contents
 |mmbt3904lt1g|Q?|MMBT3904LT1G|NPN General Purpose Transistor|[lib_onsemi](../tree/master/lib_onsemi)|
 |mmbt3906lt1g|Q?|MMBT3906LT1G|PNP General Purpose Transistor|[lib_onsemi](../tree/master/lib_onsemi)|
 |nc7sz38p5x|U?|NC7SZ38P5X|TinyLogic UHS 2-Input NAND Gate, Open Drain Output|[lib_onsemi](../tree/master/lib_onsemi)|
+|nc7wz07|U?|NC7WZ07|TinyLogic UHS Dual Buffer (Open-Drain Outputs)|[lib_onsemi](../tree/master/lib_onsemi)|
 |nsr0620p2t5g|D?|NSR0620P2T5G|500 mA, 20 V, Schottky Barrier Diode|[lib_onsemi](../tree/master/lib_onsemi)|
 |ntr4003n|Q?|NTR4003N|N-channel Mosfet|[lib_onsemi](../tree/master/lib_onsemi)|
 |nts12100emfs|D?|NTS12100EMFS|Very Low LeakageTrench-based SchottkyRectifier|[lib_onsemi](../tree/master/lib_onsemi)|
@@ -2761,6 +2763,7 @@ Contents
 |mmbt3904lt1g|Q?|MMBT3904LT1G|NPN General Purpose Transistor|[lib_onsemi](../tree/master/lib_onsemi)|
 |mmbt3906lt1g|Q?|MMBT3906LT1G|PNP General Purpose Transistor|[lib_onsemi](../tree/master/lib_onsemi)|
 |nc7sz38p5x|U?|NC7SZ38P5X|TinyLogic UHS 2-Input NAND Gate, Open Drain Output|[lib_onsemi](../tree/master/lib_onsemi)|
+|nc7wz07|U?|NC7WZ07|TinyLogic UHS Dual Buffer (Open-Drain Outputs)|[lib_onsemi](../tree/master/lib_onsemi)|
 |nsr0620p2t5g|D?|NSR0620P2T5G|500 mA, 20 V, Schottky Barrier Diode|[lib_onsemi](../tree/master/lib_onsemi)|
 |ntr4003n|Q?|NTR4003N|N-channel Mosfet|[lib_onsemi](../tree/master/lib_onsemi)|
 |nts12100emfs|D?|NTS12100EMFS|Very Low LeakageTrench-based SchottkyRectifier|[lib_onsemi](../tree/master/lib_onsemi)|
