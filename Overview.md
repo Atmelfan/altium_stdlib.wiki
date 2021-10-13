@@ -969,6 +969,8 @@ Contents
 |lm73100rpw|U?|LM73100RPW|2.7 - 23 V, 5.5 A Integrated Ideal Diode with Input Reverse Polarity and Overvoltage Protection|[lib_ti](../tree/master/lib_ti)|
 |lmg1205|U?|LMG1205|80-V, 1.2-A to 5-A, Half Bridge GaN Driver with Integrated Bootstrap Diode|[lib_ti](../tree/master/lib_ti)|
 |lsm6dsmtr|U?|LSM6DSMTR|6DOF IMU acc+gyro|[lib_st](../tree/master/lib_st)|
+|lt3015xmse|U?|LT3015xMSE|1.5A, Low Noise, Negative Linear Regulator with Precision Current Limit|[lib_analog](../tree/master/lib_analog)|
+|lt3086xfe|U?|LT3086xFE|40V, 2.1A Low Dropout Adjustable Linear Regulator with Monitoring and Cable Drop Compensation|[lib_analog](../tree/master/lib_analog)|
 |lt6018|U?|LT6018|33V, Ultralow Noise, Precision Op Amp|[lib_lineartech](../tree/master/lib_lineartech)|
 |ltc2850|U?|LTC2850|3.3V 20Mbps RS485/RS422 Transceivers|[lib_lineartech](../tree/master/lib_lineartech)|
 |ltc3265|U?|LTC3265|Low Noise Dual Supply with Boost and Inverting Charge Pumps|[lib_lineartech](../tree/master/lib_lineartech)|
@@ -1105,6 +1107,8 @@ Contents
 |adf4158|U?|ADF4158|Direct Modulation/Waveform Generating, 6.1 GHz, Fractional-N Frequency Synthesizer|[lib_analog](../tree/master/lib_analog)|
 |adf4159|U?|ADF4159|Direct Modulation/Fast Waveform Generating, 13 GHz, Fractional-N Frequency Synthesizer|[lib_analog](../tree/master/lib_analog)|
 |adg5213|U?|ADG5213|High Voltage Latch-Up Proof, Quad SPST Switches|[lib_analog](../tree/master/lib_analog)|
+|lt3015xmse|U?|LT3015xMSE|1.5A, Low Noise, Negative Linear Regulator with Precision Current Limit|[lib_analog](../tree/master/lib_analog)|
+|lt3086xfe|U?|LT3086xFE|40V, 2.1A Low Dropout Adjustable Linear Regulator with Monitoring and Cable Drop Compensation|[lib_analog](../tree/master/lib_analog)|
 |ltc3869|U?|LTC3869|Dual, 2-Phase Synchronous Step-Down DC/DC Controllers|[lib_analog](../tree/master/lib_analog)|
 |ltc4370xms|U?|LTC4370xMS|Two-Supply Diode-OR Current Balancing Controller|[lib_analog](../tree/master/lib_analog)|
 |ltc4421xuhe|U?|LTC4421xUHE|High Power Prioritized PowerPath Controller|[lib_analog](../tree/master/lib_analog)|
@@ -2746,6 +2750,8 @@ Contents
 |lsk389|Q?|LSK389A|Ultra Low Noise Monolithic Dual N-Channel JFET Amplifier|[lib_linearsystems](../tree/master/lib_linearsystems)|
 |lsk489|Q?|LSK489A|LOW NOISE LOW CAPACITANCE MONOLITHIC DUAL N-CHANNEL JFET AMPLIFIER|[lib_linearsystems](../tree/master/lib_linearsystems)|
 |lsm6dsmtr|U?|LSM6DSMTR|6DOF IMU acc+gyro|[lib_st](../tree/master/lib_st)|
+|lt3015xmse|U?|LT3015xMSE|1.5A, Low Noise, Negative Linear Regulator with Precision Current Limit|[lib_analog](../tree/master/lib_analog)|
+|lt3086xfe|U?|LT3086xFE|40V, 2.1A Low Dropout Adjustable Linear Regulator with Monitoring and Cable Drop Compensation|[lib_analog](../tree/master/lib_analog)|
 |lt6018|U?|LT6018|33V, Ultralow Noise, Precision Op Amp|[lib_lineartech](../tree/master/lib_lineartech)|
 |ltc2850|U?|LTC2850|3.3V 20Mbps RS485/RS422 Transceivers|[lib_lineartech](../tree/master/lib_lineartech)|
 |ltc3265|U?|LTC3265|Low Noise Dual Supply with Boost and Inverting Charge Pumps|[lib_lineartech](../tree/master/lib_lineartech)|
