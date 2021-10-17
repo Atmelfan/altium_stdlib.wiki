@@ -392,6 +392,7 @@ Contents
 |si3493ddv|Q?|Si3493DDV|P-Channel 20 V (D-S) MOSFET|[lib_vishay](../tree/master/lib_vishay)|
 |si7149adp|Q?|Si7149ADP|P-Channel 30 V (D-S) MOSFET|[lib_vishay](../tree/master/lib_vishay)|
 |sir158dp|Q?|SiR158DP|N-Channel 30 V (D-S) MOSFET|[lib_vishay](../tree/master/lib_vishay)|
+|ssm2212|Q?|SSM2212|Audio, Dual-Matched NPN Transistor|[lib_analog](../tree/master/lib_analog)|
 |ssm3J15fu,lf|Q?|SSM3J15FU,LF|Field Effect Transistor Silicon P Channel MOS Type|[lib_toshiba](../tree/master/lib_toshiba)|
 |sst439x|Q?|SST439x|SINGLE N-CHANNEL JFET SWITCH|[lib_linearsystems](../tree/master/lib_linearsystems)|
   
@@ -1112,6 +1113,7 @@ Contents
 |ltc3869|U?|LTC3869|Dual, 2-Phase Synchronous Step-Down DC/DC Controllers|[lib_analog](../tree/master/lib_analog)|
 |ltc4370xms|U?|LTC4370xMS|Two-Supply Diode-OR Current Balancing Controller|[lib_analog](../tree/master/lib_analog)|
 |ltc4421xuhe|U?|LTC4421xUHE|High Power Prioritized PowerPath Controller|[lib_analog](../tree/master/lib_analog)|
+|ssm2212|Q?|SSM2212|Audio, Dual-Matched NPN Transistor|[lib_analog](../tree/master/lib_analog)|
   
 
 ## lib_bosch
@@ -2807,6 +2809,7 @@ Contents
 |srn8040ta|L?|SRN8040TA-4R7|Semi-shielded Power Inductors|[lib_bourns](../tree/master/lib_bourns)|
 |srr1260|L?|SRR1260||[lib_bourns](../tree/master/lib_bourns)|
 |srr4028|L?|SRR4028||[lib_bourns](../tree/master/lib_bourns)|
+|ssm2212|Q?|SSM2212|Audio, Dual-Matched NPN Transistor|[lib_analog](../tree/master/lib_analog)|
 |ssm3J15fu,lf|Q?|SSM3J15FU,LF|Field Effect Transistor Silicon P Channel MOS Type|[lib_toshiba](../tree/master/lib_toshiba)|
 |ssm6l61nulf|U?|SSM6L61NU,LF|2 MOSFET in one package. 1 NMOS and one PMOS.|[lib_toshiba](../tree/master/lib_toshiba)|
 |sst439x|Q?|SST439x|SINGLE N-CHANNEL JFET SWITCH|[lib_linearsystems](../tree/master/lib_linearsystems)|
