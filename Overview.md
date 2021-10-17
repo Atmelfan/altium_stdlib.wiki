@@ -59,6 +59,7 @@ Contents
 	* [lib_gpa](#lib_gpa)
 	* [lib_hirose](#lib_hirose)
 	* [lib_infineon](#lib_infineon)
+	* [lib_interfet](#lib_interfet)
 	* [lib_invensense](#lib_invensense)
 	* [lib_jst](#lib_jst)
 	* [lib_keystone](#lib_keystone)
@@ -378,6 +379,7 @@ Contents
 |dmg1013uw|Q?|DMG1013UW|P-CHANNEL ENHANCEM ENT MODE MOSFET|[lib_diodesinc](../tree/master/lib_diodesinc)|
 |dmn26d0ut|Q?|DMN26D0UT|N-channel MOSFET|[lib_diodesinc](../tree/master/lib_diodesinc)|
 |epc2030|Q?|EPC2010|GaN Enhancement Mode Power Transistor|[lib_epc](../tree/master/lib_epc)|
+|if3602_to78|Q?|IF3602|Dual Matched N-Channel JFET|[lib_interfet](../tree/master/lib_interfet)|
 |irfh3702|Q?|IRFH3702|HEXFET Power MOSFET|[lib_infineon](../tree/master/lib_infineon)|
 |irfhm9331|Q?|IRFHM9331|HEXFET Power MOSFET|[lib_infineon](../tree/master/lib_infineon)|
 |lsk170|Q?|LSK170|High Input Impedance, Ultra-Low Noise, Single N-Channel JFET|[lib_linearsystems](../tree/master/lib_linearsystems)|
@@ -1318,6 +1320,14 @@ Contents
 |irfh3702|Q?|IRFH3702|HEXFET Power MOSFET|[lib_infineon](../tree/master/lib_infineon)|
 |irfhm9331|Q?|IRFHM9331|HEXFET Power MOSFET|[lib_infineon](../tree/master/lib_infineon)|
 |tle493d-w2b6|U?|TLE493-W2B6|Low Power 3D Hall Sensor with I2C Interface and Wake Up Function|[lib_infineon](../tree/master/lib_infineon)|
+  
+
+## lib_interfet
+  
+
+|id|designator|Comment|description|library|
+| :---: | :---: | :---: | :---: | :---: |
+|if3602_to78|Q?|IF3602|Dual Matched N-Channel JFET|[lib_interfet](../tree/master/lib_interfet)|
   
 
 ## lib_invensense
@@ -2735,6 +2745,7 @@ Contents
 |header_1x8_100mil|J?|Header 1x8|2.54mm pitch single row header|[lib_connectors](../tree/master/lib_connectors)|
 |icm-20689|U?|ICM-20689|6axis acc+gyro|[lib_invensense](../tree/master/lib_invensense)|
 |ics-43432|U?|ICS-43432||[lib_invensense](../tree/master/lib_invensense)|
+|if3602_to78|Q?|IF3602|Dual Matched N-Channel JFET|[lib_interfet](../tree/master/lib_interfet)|
 |ina180a1|U?|INA180A1|Low- and High-Side Voltage Output, Current-Sense Amplifiers|[lib_ti](../tree/master/lib_ti)|
 |ina180a2|U?|INA180A2|Low- and High-Side Voltage Output, Current-Sense Amplifiers|[lib_ti](../tree/master/lib_ti)|
 |ina180a3|U?|INA180A3|Low- and High-Side Voltage Output, Current-Sense Amplifiers|[lib_ti](../tree/master/lib_ti)|
