@@ -226,6 +226,7 @@ Contents
 |mpcie_edge_conn|J?|mini PCIe||[lib_edgeconnectors](../tree/master/lib_edgeconnectors)|
 |nvidia_jetson_xavier_nx|J?|2309413-1|NVIDIA Jetson Xavier NX System-on-Module Volta GPU + Carmel CPU+ 8GB LPDDR4x + 16GB eMMC 5.1|[lib_nvidia](../tree/master/lib_nvidia)|
 |raspicm2|J?|Raspberry CM2||[lib_raspberry](../tree/master/lib_raspberry)|
+|raspicm4|J?|CM4||[lib_raspberry](../tree/master/lib_raspberry)|
 |s4b-xh-sm4-tb|J?|S4B-XH-SM4-TB|2.5mm pitch/Disconnectable Crimp style connectors|[lib_jst](../tree/master/lib_jst)|
 |seaf8-10-05.0-l-04-2-k|J?|SEAF8-10-05.0-L-04-2-K|0.80 mm SEARAY High-Speed High-Density Open-Pin-Field Array Socket|[lib_samtec](../tree/master/lib_samtec)|
 |sfv6r-2ste1hlf|J?|SFV6R-2STE1HLF|6 Position FFC, FPC Connector Contacts, Top 0.020" (0.50mm) Surface Mount, Right Angle|[lib_amphenol](../tree/master/lib_amphenol)|
@@ -938,6 +939,8 @@ Contents
 |acs70331|U?|ACS70331|High Sensitivity, 1 MHz, GMR-Based Current Sensor IC in Space-Saving Low Resistance QFN package|[lib_allegro](../tree/master/lib_allegro)|
 |ad7150|U?|AD7150|Ultra-Low Power, 2-Channel, Capacitance Converter for Proximity Sensing|[lib_analog](../tree/master/lib_analog)|
 |ad8429brz|U?|AD8429BRZ|1 nV/vHz Low Noise Instrumentation Amplifier|[lib_analog](../tree/master/lib_analog)|
+|ad8599-ep|U?|AD8599-EP|Dual, Ultralow Distortion, Ultralow Noise Op Amp|[lib_analog](../tree/master/lib_analog)|
+|ad8676xrz|U?|AD8676xRZ|Ultraprecision, 36 V, 2.8 nV/vHz Dual Rail-to-Rail Output Op Amp|[lib_analog](../tree/master/lib_analog)|
 |adf4158|U?|ADF4158|Direct Modulation/Waveform Generating, 6.1 GHz, Fractional-N Frequency Synthesizer|[lib_analog](../tree/master/lib_analog)|
 |adf4159|U?|ADF4159|Direct Modulation/Fast Waveform Generating, 13 GHz, Fractional-N Frequency Synthesizer|[lib_analog](../tree/master/lib_analog)|
 |adg5213|U?|ADG5213|High Voltage Latch-Up Proof, Quad SPST Switches|[lib_analog](../tree/master/lib_analog)|
@@ -968,6 +971,7 @@ Contents
 |ina219aidcnx|U?|INA219AIDCNx|INA219 Zero-Drift, Bidirectional Current/Power Monitor With I2C Interface|[lib_ti](../tree/master/lib_ti)|
 |ina3221|U?|INA3221|Triple-Channel, High-Side Measurement. Shunt and Bus Voltage Monitor with I 2 C- and SMBUS-Compatible Interface|[lib_ti](../tree/master/lib_ti)|
 |inmp621|U?|INMP621|Wide Dynamic Range Microphone with PDM Digital Output|[lib_invensense](../tree/master/lib_invensense)|
+|lm399ah|U?|LM399AH|Precision Reference|[lib_analog](../tree/master/lib_analog)|
 |lm5050-1|U?|LM505-1|High-Side OR-ing FET Controller|[lib_ti](../tree/master/lib_ti)|
 |lm5069|U?|LM5069|Positive High-Voltage Hot Swap and In-Rush Current Controller With Power Limiting|[lib_ti](../tree/master/lib_ti)|
 |lm73100rpw|U?|LM73100RPW|2.7 - 23 V, 5.5 A Integrated Ideal Diode with Input Reverse Polarity and Overvoltage Protection|[lib_ti](../tree/master/lib_ti)|
@@ -976,11 +980,14 @@ Contents
 |lt3015xmse|U?|LT3015xMSE|1.5A, Low Noise, Negative Linear Regulator with Precision Current Limit|[lib_analog](../tree/master/lib_analog)|
 |lt3086xfe|U?|LT3086xFE|40V, 2.1A Low Dropout Adjustable Linear Regulator with Monitoring and Cable Drop Compensation|[lib_analog](../tree/master/lib_analog)|
 |lt6018|U?|LT6018|33V, Ultralow Noise, Precision Op Amp|[lib_lineartech](../tree/master/lib_lineartech)|
+|ltc2440xgn|U?|LTC2440xGN|24-Bit High Speed Differential ?? ADC with Selectable Speed/Resolution|[lib_analog](../tree/master/lib_analog)|
+|ltc2642xms-xx|U?|LTC2642xMS-xx|16-/14-/12-Bit VOUT DACs|[lib_analog](../tree/master/lib_analog)|
 |ltc2850|U?|LTC2850|3.3V 20Mbps RS485/RS422 Transceivers|[lib_lineartech](../tree/master/lib_lineartech)|
 |ltc3265|U?|LTC3265|Low Noise Dual Supply with Boost and Inverting Charge Pumps|[lib_lineartech](../tree/master/lib_lineartech)|
 |ltc3869|U?|LTC3869|Dual, 2-Phase Synchronous Step-Down DC/DC Controllers|[lib_analog](../tree/master/lib_analog)|
 |ltc4370xms|U?|LTC4370xMS|Two-Supply Diode-OR Current Balancing Controller|[lib_analog](../tree/master/lib_analog)|
 |ltc4421xuhe|U?|LTC4421xUHE|High Power Prioritized PowerPath Controller|[lib_analog](../tree/master/lib_analog)|
+|ltc6362xms8|U?|LTC6362xMS8|Precision, Low Power Rail-to-Rail Input/Output Differential Op Amp/SAR ADC Driver|[lib_analog](../tree/master/lib_analog)|
 |ltc7800|U?|LTC7800|Low IQ, 60V, High Frequency Synchronous Step-Down Controller|[lib_lineartech](../tree/master/lib_lineartech)|
 |max98357xxte|U?|MAX98357AETE|Tiny, Low-Cost, PCM Class D Amplifier with Class AB Performance|[lib_maxim](../tree/master/lib_maxim)|
 |mcp6v61|U?|MCP6V61|80 �A, 1 MHz Zero-Drift Op Amps|[lib_microchip](../tree/master/lib_microchip)|
@@ -989,9 +996,11 @@ Contents
 |mic5365|U?|MIC5213-X.X|Teeny� SC-70 �Cap Low-Dropout Regulator|[lib_microchip](../tree/master/lib_microchip)|
 |nc7sz38p5x|U?|NC7SZ38P5X|TinyLogic UHS 2-Input NAND Gate, Open Drain Output|[lib_onsemi](../tree/master/lib_onsemi)|
 |nc7wz07|U?|NC7WZ07|TinyLogic UHS Dual Buffer (Open-Drain Outputs)|[lib_onsemi](../tree/master/lib_onsemi)|
+|opa4140aipw|U?|OPA4140AIPW|High-Precision, Low-Noise, Rail-to-Rail Output, 11-MHz, JFET Op Amp|[lib_ti](../tree/master/lib_ti)|
 |pca9633dp2|U?|PCA9633DP2|4-bit Fm+ I2C-bus LED driver|[lib_nxp](../tree/master/lib_nxp)|
 |pca9685bs|U?|PCA9685BS|16-channel, 12-bit PWM Fm+ I2C-bus LED controller|[lib_nxp](../tree/master/lib_nxp)|
 |raspberry_2x20_con|U?|Raspberry PI|Raspberry PI 2x20 connector|[lib_raspberry](../tree/master/lib_raspberry)|
+|rp2040|U?|RP2040|A microcontroller by Raspberry Pi|[lib_raspberry](../tree/master/lib_raspberry)|
 |sn65hvd72|U?|SN65HVD72|3.3-V Supply RS-485 With IEC ESD Protection|[lib_ti](../tree/master/lib_ti)|
 |sn74lv4t125|U?|74LV4T125A|Quadruple Bus Buffer Gates With 3-State Outputs|[lib_ti](../tree/master/lib_ti)|
 |sn74lvc1t45|U?|SN74LVC1T45|Single-Bit Dual-Supply Bus Transceiver With Configurable Voltage Translation and 3-State Outputs|[lib_ti](../tree/master/lib_ti)|
@@ -1108,15 +1117,21 @@ Contents
 | :---: | :---: | :---: | :---: | :---: |
 |ad7150|U?|AD7150|Ultra-Low Power, 2-Channel, Capacitance Converter for Proximity Sensing|[lib_analog](../tree/master/lib_analog)|
 |ad8429brz|U?|AD8429BRZ|1 nV/vHz Low Noise Instrumentation Amplifier|[lib_analog](../tree/master/lib_analog)|
+|ad8599-ep|U?|AD8599-EP|Dual, Ultralow Distortion, Ultralow Noise Op Amp|[lib_analog](../tree/master/lib_analog)|
+|ad8676xrz|U?|AD8676xRZ|Ultraprecision, 36 V, 2.8 nV/vHz Dual Rail-to-Rail Output Op Amp|[lib_analog](../tree/master/lib_analog)|
 |adf4158|U?|ADF4158|Direct Modulation/Waveform Generating, 6.1 GHz, Fractional-N Frequency Synthesizer|[lib_analog](../tree/master/lib_analog)|
 |adf4159|U?|ADF4159|Direct Modulation/Fast Waveform Generating, 13 GHz, Fractional-N Frequency Synthesizer|[lib_analog](../tree/master/lib_analog)|
 |adg5213|U?|ADG5213|High Voltage Latch-Up Proof, Quad SPST Switches|[lib_analog](../tree/master/lib_analog)|
+|lm399ah|U?|LM399AH|Precision Reference|[lib_analog](../tree/master/lib_analog)|
 |lt3015xmse|U?|LT3015xMSE|1.5A, Low Noise, Negative Linear Regulator with Precision Current Limit|[lib_analog](../tree/master/lib_analog)|
 |lt3086xfe|U?|LT3086xFE|40V, 2.1A Low Dropout Adjustable Linear Regulator with Monitoring and Cable Drop Compensation|[lib_analog](../tree/master/lib_analog)|
 |lt5400-1|RN?|LT5400-1|Quad Matched Resistor Network|[lib_analog](../tree/master/lib_analog)|
+|ltc2440xgn|U?|LTC2440xGN|24-Bit High Speed Differential ?? ADC with Selectable Speed/Resolution|[lib_analog](../tree/master/lib_analog)|
+|ltc2642xms-xx|U?|LTC2642xMS-xx|16-/14-/12-Bit VOUT DACs|[lib_analog](../tree/master/lib_analog)|
 |ltc3869|U?|LTC3869|Dual, 2-Phase Synchronous Step-Down DC/DC Controllers|[lib_analog](../tree/master/lib_analog)|
 |ltc4370xms|U?|LTC4370xMS|Two-Supply Diode-OR Current Balancing Controller|[lib_analog](../tree/master/lib_analog)|
 |ltc4421xuhe|U?|LTC4421xUHE|High Power Prioritized PowerPath Controller|[lib_analog](../tree/master/lib_analog)|
+|ltc6362xms8|U?|LTC6362xMS8|Precision, Low Power Rail-to-Rail Input/Output Differential Op Amp/SAR ADC Driver|[lib_analog](../tree/master/lib_analog)|
 |ssm2212|Q?|SSM2212|Audio, Dual-Matched NPN Transistor|[lib_analog](../tree/master/lib_analog)|
   
 
@@ -1528,6 +1543,8 @@ Contents
 |CMP-1241-00555-1|J?|54548-2271|0.5 mm Pitch Easy-On(TM) Type FPC Connector, 1.2 mm Mated Height, Right Angle, ZIF, SMT, Bottom Contact, 22 Circuits, -20 to 85 degC, ELV and RoHS Compliant, Tape and Reel|[lib_raspberry](../tree/master/lib_raspberry)|
 |raspberry_2x20_con|U?|Raspberry PI|Raspberry PI 2x20 connector|[lib_raspberry](../tree/master/lib_raspberry)|
 |raspicm2|J?|Raspberry CM2||[lib_raspberry](../tree/master/lib_raspberry)|
+|raspicm4|J?|CM4||[lib_raspberry](../tree/master/lib_raspberry)|
+|rp2040|U?|RP2040|A microcontroller by Raspberry Pi|[lib_raspberry](../tree/master/lib_raspberry)|
   
 
 ## lib_rohm
@@ -2048,6 +2065,7 @@ Contents
 |lm5069|U?|LM5069|Positive High-Voltage Hot Swap and In-Rush Current Controller With Power Limiting|[lib_ti](../tree/master/lib_ti)|
 |lm73100rpw|U?|LM73100RPW|2.7 - 23 V, 5.5 A Integrated Ideal Diode with Input Reverse Polarity and Overvoltage Protection|[lib_ti](../tree/master/lib_ti)|
 |lmg1205|U?|LMG1205|80-V, 1.2-A to 5-A, Half Bridge GaN Driver with Integrated Bootstrap Diode|[lib_ti](../tree/master/lib_ti)|
+|opa4140aipw|U?|OPA4140AIPW|High-Precision, Low-Noise, Rail-to-Rail Output, 11-MHz, JFET Op Amp|[lib_ti](../tree/master/lib_ti)|
 |sn65hvd72|U?|SN65HVD72|3.3-V Supply RS-485 With IEC ESD Protection|[lib_ti](../tree/master/lib_ti)|
 |sn74lv4t125|U?|74LV4T125A|Quadruple Bus Buffer Gates With 3-State Outputs|[lib_ti](../tree/master/lib_ti)|
 |sn74lvc1t45|U?|SN74LVC1T45|Single-Bit Dual-Supply Bus Transceiver With Configurable Voltage Translation and 3-State Outputs|[lib_ti](../tree/master/lib_ti)|
@@ -2681,6 +2699,8 @@ Contents
 |acs70331|U?|ACS70331|High Sensitivity, 1 MHz, GMR-Based Current Sensor IC in Space-Saving Low Resistance QFN package|[lib_allegro](../tree/master/lib_allegro)|
 |ad7150|U?|AD7150|Ultra-Low Power, 2-Channel, Capacitance Converter for Proximity Sensing|[lib_analog](../tree/master/lib_analog)|
 |ad8429brz|U?|AD8429BRZ|1 nV/vHz Low Noise Instrumentation Amplifier|[lib_analog](../tree/master/lib_analog)|
+|ad8599-ep|U?|AD8599-EP|Dual, Ultralow Distortion, Ultralow Noise Op Amp|[lib_analog](../tree/master/lib_analog)|
+|ad8676xrz|U?|AD8676xRZ|Ultraprecision, 36 V, 2.8 nV/vHz Dual Rail-to-Rail Output Op Amp|[lib_analog](../tree/master/lib_analog)|
 |adf4158|U?|ADF4158|Direct Modulation/Waveform Generating, 6.1 GHz, Fractional-N Frequency Synthesizer|[lib_analog](../tree/master/lib_analog)|
 |adf4159|U?|ADF4159|Direct Modulation/Fast Waveform Generating, 13 GHz, Fractional-N Frequency Synthesizer|[lib_analog](../tree/master/lib_analog)|
 |adg5213|U?|ADG5213|High Voltage Latch-Up Proof, Quad SPST Switches|[lib_analog](../tree/master/lib_analog)|
@@ -2694,6 +2714,7 @@ Contents
 |bq25703a|U?|BQ25703A|I2C Multi-Chemistry Battery Buck-Boost Charge Controller With System Power Monitor and Processor Hot Monitor|[lib_ti](../tree/master/lib_ti)|
 |bq2960xx|U?|BQ2960XX|BQ296xxx Overvoltage Protection for 2-Series, 3-Series, and 4-Series Cell Li-Ion Batteries with Regulated Output Supply|[lib_ti](../tree/master/lib_ti)|
 |bq2961xx|U?|BQ2961XX|BQ296xxx Overvoltage Protection for 2-Series, 3-Series, and 4-Series Cell Li-Ion Batteries with Regulated Output Supply|[lib_ti](../tree/master/lib_ti)|
+|raspicm4|J?|CM4||[lib_raspberry](../tree/master/lib_raspberry)|
 |cms-15113-078s|LS?|CMS-15113-078S|Speakers & Transducers 0.7W 8ohm 700Hz 15x11mm SpringContct|[lib_cui](../tree/master/lib_cui)|
 |csd87312q3e|Q?|CSD87312Q3E|Dual 30-V N-Channel NexFET� Power MOSFETs|[lib_ti](../tree/master/lib_ti)|
 |csd87588n|U?|CSD87588N|Synchronous Buck NexFET� Power Block II|[lib_ti](../tree/master/lib_ti)|
@@ -2757,6 +2778,7 @@ Contents
 |inmp621|U?|INMP621|Wide Dynamic Range Microphone with PDM Digital Output|[lib_invensense](../tree/master/lib_invensense)|
 |irfh3702|Q?|IRFH3702|HEXFET Power MOSFET|[lib_infineon](../tree/master/lib_infineon)|
 |irfhm9331|Q?|IRFHM9331|HEXFET Power MOSFET|[lib_infineon](../tree/master/lib_infineon)|
+|lm399ah|U?|LM399AH|Precision Reference|[lib_analog](../tree/master/lib_analog)|
 |lm5050-1|U?|LM505-1|High-Side OR-ing FET Controller|[lib_ti](../tree/master/lib_ti)|
 |lm5069|U?|LM5069|Positive High-Voltage Hot Swap and In-Rush Current Controller With Power Limiting|[lib_ti](../tree/master/lib_ti)|
 |lm73100rpw|U?|LM73100RPW|2.7 - 23 V, 5.5 A Integrated Ideal Diode with Input Reverse Polarity and Overvoltage Protection|[lib_ti](../tree/master/lib_ti)|
@@ -2769,11 +2791,14 @@ Contents
 |lt3086xfe|U?|LT3086xFE|40V, 2.1A Low Dropout Adjustable Linear Regulator with Monitoring and Cable Drop Compensation|[lib_analog](../tree/master/lib_analog)|
 |lt5400-1|RN?|LT5400-1|Quad Matched Resistor Network|[lib_analog](../tree/master/lib_analog)|
 |lt6018|U?|LT6018|33V, Ultralow Noise, Precision Op Amp|[lib_lineartech](../tree/master/lib_lineartech)|
+|ltc2440xgn|U?|LTC2440xGN|24-Bit High Speed Differential ?? ADC with Selectable Speed/Resolution|[lib_analog](../tree/master/lib_analog)|
+|ltc2642xms-xx|U?|LTC2642xMS-xx|16-/14-/12-Bit VOUT DACs|[lib_analog](../tree/master/lib_analog)|
 |ltc2850|U?|LTC2850|3.3V 20Mbps RS485/RS422 Transceivers|[lib_lineartech](../tree/master/lib_lineartech)|
 |ltc3265|U?|LTC3265|Low Noise Dual Supply with Boost and Inverting Charge Pumps|[lib_lineartech](../tree/master/lib_lineartech)|
 |ltc3869|U?|LTC3869|Dual, 2-Phase Synchronous Step-Down DC/DC Controllers|[lib_analog](../tree/master/lib_analog)|
 |ltc4370xms|U?|LTC4370xMS|Two-Supply Diode-OR Current Balancing Controller|[lib_analog](../tree/master/lib_analog)|
 |ltc4421xuhe|U?|LTC4421xUHE|High Power Prioritized PowerPath Controller|[lib_analog](../tree/master/lib_analog)|
+|ltc6362xms8|U?|LTC6362xMS8|Precision, Low Power Rail-to-Rail Input/Output Differential Op Amp/SAR ADC Driver|[lib_analog](../tree/master/lib_analog)|
 |ltc7800|U?|LTC7800|Low IQ, 60V, High Frequency Synchronous Step-Down Controller|[lib_lineartech](../tree/master/lib_lineartech)|
 |1|MP?|M2.5x6.5mm|WA-SMSI SMT Steel Spacer, M2.5 Thread Internal, OD 5.1mm, M2.5x6.5mm|[lib_nvidia](../tree/master/lib_nvidia)|
 |mounting_hole|MH?|M3|Mounting hole|[lib_mechanical](../tree/master/lib_mechanical)|
@@ -2789,6 +2814,7 @@ Contents
 |nsr0620p2t5g|D?|NSR0620P2T5G|500 mA, 20 V, Schottky Barrier Diode|[lib_onsemi](../tree/master/lib_onsemi)|
 |ntr4003n|Q?|NTR4003N|N-channel Mosfet|[lib_onsemi](../tree/master/lib_onsemi)|
 |nts12100emfs|D?|NTS12100EMFS|Very Low LeakageTrench-based SchottkyRectifier|[lib_onsemi](../tree/master/lib_onsemi)|
+|opa4140aipw|U?|OPA4140AIPW|High-Precision, Low-Noise, Rail-to-Rail Output, 11-MHz, JFET Op Amp|[lib_ti](../tree/master/lib_ti)|
 |pa5004.222nlt|L?|PA5004.222NLT|High Current Composite Inductor|[lib_pulse](../tree/master/lib_pulse)|
 |pca9633dp2|U?|PCA9633DP2|4-bit Fm+ I2C-bus LED driver|[lib_nxp](../tree/master/lib_nxp)|
 |pca9685bs|U?|PCA9685BS|16-channel, 12-bit PWM Fm+ I2C-bus LED controller|[lib_nxp](../tree/master/lib_nxp)|
@@ -2798,6 +2824,7 @@ Contents
 |PE-54038NL|L?|PE-54038NL|High Current torodial Inductor|[lib_pulse](../tree/master/lib_pulse)|
 |PE-54040NL|L?|PE-54040NL|High Current torodial Inductor|[lib_pulse](../tree/master/lib_pulse)|
 |qre1113|RFX?|QRE1113|Miniature Reflective Object Sensor|[lib_onsemi](../tree/master/lib_onsemi)|
+|rp2040|U?|RP2040|A microcontroller by Raspberry Pi|[lib_raspberry](../tree/master/lib_raspberry)|
 |rq3e100bn|Q?|RQ3E100BN|Nch 30V 21A Power MOSFET |[lib_rohm](../tree/master/lib_rohm)|
 |rq3e120at|Q?|RQ3E120AT|Pch -30V -39A Power MOSFET|[lib_rohm](../tree/master/lib_rohm)|
 |ru1j002yn|Q?|RU1J002YN|N-channel 50V 200mA Small signal MOSFET|[lib_rohm](../tree/master/lib_rohm)|
