@@ -978,7 +978,9 @@ Contents
 |lmg1205|U?|LMG1205|80-V, 1.2-A to 5-A, Half Bridge GaN Driver with Integrated Bootstrap Diode|[lib_ti](../tree/master/lib_ti)|
 |lsm6dsmtr|U?|LSM6DSMTR|6DOF IMU acc+gyro|[lib_st](../tree/master/lib_st)|
 |lt3015xmse|U?|LT3015xMSE|1.5A, Low Noise, Negative Linear Regulator with Precision Current Limit|[lib_analog](../tree/master/lib_analog)|
+|lt3045-1|U?|LT3045-1|20V, 500mA, Ultralow Noise, Ultrahigh PSRR Linear Regulator with VIOC Control|[lib_analog](../tree/master/lib_analog)|
 |lt3086xfe|U?|LT3086xFE|40V, 2.1A Low Dropout Adjustable Linear Regulator with Monitoring and Cable Drop Compensation|[lib_analog](../tree/master/lib_analog)|
+|lt3094|U?|LT3094|�20V, 500mA, Ultralow Noise, Ultrahigh PSRR Negative Linear Regulator|[lib_analog](../tree/master/lib_analog)|
 |lt6018|U?|LT6018|33V, Ultralow Noise, Precision Op Amp|[lib_lineartech](../tree/master/lib_lineartech)|
 |ltc2440xgn|U?|LTC2440xGN|24-Bit High Speed Differential ?? ADC with Selectable Speed/Resolution|[lib_analog](../tree/master/lib_analog)|
 |ltc2642xms-xx|U?|LTC2642xMS-xx|16-/14-/12-Bit VOUT DACs|[lib_analog](../tree/master/lib_analog)|
@@ -1124,7 +1126,9 @@ Contents
 |adg5213|U?|ADG5213|High Voltage Latch-Up Proof, Quad SPST Switches|[lib_analog](../tree/master/lib_analog)|
 |lm399ah|U?|LM399AH|Precision Reference|[lib_analog](../tree/master/lib_analog)|
 |lt3015xmse|U?|LT3015xMSE|1.5A, Low Noise, Negative Linear Regulator with Precision Current Limit|[lib_analog](../tree/master/lib_analog)|
+|lt3045-1|U?|LT3045-1|20V, 500mA, Ultralow Noise, Ultrahigh PSRR Linear Regulator with VIOC Control|[lib_analog](../tree/master/lib_analog)|
 |lt3086xfe|U?|LT3086xFE|40V, 2.1A Low Dropout Adjustable Linear Regulator with Monitoring and Cable Drop Compensation|[lib_analog](../tree/master/lib_analog)|
+|lt3094|U?|LT3094|�20V, 500mA, Ultralow Noise, Ultrahigh PSRR Negative Linear Regulator|[lib_analog](../tree/master/lib_analog)|
 |lt5400-1|RN?|LT5400-1|Quad Matched Resistor Network|[lib_analog](../tree/master/lib_analog)|
 |ltc2440xgn|U?|LTC2440xGN|24-Bit High Speed Differential ?? ADC with Selectable Speed/Resolution|[lib_analog](../tree/master/lib_analog)|
 |ltc2642xms-xx|U?|LTC2642xMS-xx|16-/14-/12-Bit VOUT DACs|[lib_analog](../tree/master/lib_analog)|
@@ -2788,7 +2792,9 @@ Contents
 |lsk489|Q?|LSK489A|LOW NOISE LOW CAPACITANCE MONOLITHIC DUAL N-CHANNEL JFET AMPLIFIER|[lib_linearsystems](../tree/master/lib_linearsystems)|
 |lsm6dsmtr|U?|LSM6DSMTR|6DOF IMU acc+gyro|[lib_st](../tree/master/lib_st)|
 |lt3015xmse|U?|LT3015xMSE|1.5A, Low Noise, Negative Linear Regulator with Precision Current Limit|[lib_analog](../tree/master/lib_analog)|
+|lt3045-1|U?|LT3045-1|20V, 500mA, Ultralow Noise, Ultrahigh PSRR Linear Regulator with VIOC Control|[lib_analog](../tree/master/lib_analog)|
 |lt3086xfe|U?|LT3086xFE|40V, 2.1A Low Dropout Adjustable Linear Regulator with Monitoring and Cable Drop Compensation|[lib_analog](../tree/master/lib_analog)|
+|lt3094|U?|LT3094|�20V, 500mA, Ultralow Noise, Ultrahigh PSRR Negative Linear Regulator|[lib_analog](../tree/master/lib_analog)|
 |lt5400-1|RN?|LT5400-1|Quad Matched Resistor Network|[lib_analog](../tree/master/lib_analog)|
 |lt6018|U?|LT6018|33V, Ultralow Noise, Precision Op Amp|[lib_lineartech](../tree/master/lib_lineartech)|
 |ltc2440xgn|U?|LTC2440xGN|24-Bit High Speed Differential ?? ADC with Selectable Speed/Resolution|[lib_analog](../tree/master/lib_analog)|
