@@ -138,6 +138,7 @@ Contents
 |diode_dual_ca|D?|BAS40-6|Diode Common Anode|[lib_actives](../tree/master/lib_actives)|
 |diode_dual_ca|D?|BAS40-4|Schottky diode dual series|[lib_actives](../tree/master/lib_actives)|
 |diode_dual_ca|D?|BAS40-4|Diode dual series|[lib_actives](../tree/master/lib_actives)|
+|diode_dual_ca|D?|BAV199|Low-leakage double diode|[lib_nxp](../tree/master/lib_nxp)|
 |diode_dual_cc|D?|*|Schottky diode Common Cathode|[lib_actives](../tree/master/lib_actives)|
 |diode_dual_cc|D?|BAS40-5|Diode Common Cathode|[lib_actives](../tree/master/lib_actives)|
 |esda25w|D?|ESDA25W|TRANSIL array for data protection|[lib_st](../tree/master/lib_st)|
@@ -1016,6 +1017,8 @@ Contents
 |stusb4500qtr|U?|STUSB4500|Standalone USB PD sink controller with short-to-VBUS protections|[lib_st](../tree/master/lib_st)|
 |tca9543a|U?|TCA9543A|Low Voltage 2-Channel I2C Bus Switch With Interrupt Logic And Reset|[lib_ti](../tree/master/lib_ti)|
 |tle493d-w2b6|U?|TLE493-W2B6|Low Power 3D Hall Sensor with I2C Interface and Wake Up Function|[lib_infineon](../tree/master/lib_infineon)|
+|tlp182|U?|tlp182|TLP182 low AC input type photocoupler |[lib_toshiba](../tree/master/lib_toshiba)|
+|tlp3905|U?|TLP3905|TLP3905 Photovoltaic optocoupler|[lib_toshiba](../tree/master/lib_toshiba)|
 |tlv740xxpdbvr|U?|TLV740xxPDBVR|300-mA, Low-Dropout Regulator With Foldback Current Limit|[lib_ti](../tree/master/lib_ti)|
 |tmp464rgt|U?|TMP464|High-Accuracy 5-Channel (4-Remote and 1-Local) Temperature Sensor|[lib_ti](../tree/master/lib_ti)|
 |tmp512|U?|TMP512|Temperature and Power Supply System Monitors|[lib_ti](../tree/master/lib_ti)|
@@ -1481,6 +1484,7 @@ Contents
 | :---: | :---: | :---: | :---: | :---: |
 |74lvc1g07gw|U?|74LVC1G07GW|Buffer with open-drain output|[lib_nxp](../tree/master/lib_nxp)|
 |74lvc1g126gw|U?|74LVC1G126GW|Bus buffer/line driver; 3-state|[lib_nxp](../tree/master/lib_nxp)|
+|diode_dual_ca|D?|BAV199|Low-leakage double diode|[lib_nxp](../tree/master/lib_nxp)|
 |pca9633dp2|U?|PCA9633DP2|4-bit Fm+ I2C-bus LED driver|[lib_nxp](../tree/master/lib_nxp)|
 |pca9685bs|U?|PCA9685BS|16-channel, 12-bit PWM Fm+ I2C-bus LED controller|[lib_nxp](../tree/master/lib_nxp)|
   
@@ -2107,6 +2111,8 @@ Contents
 | :---: | :---: | :---: | :---: | :---: |
 |ssm3J15fu,lf|Q?|SSM3J15FU,LF|Field Effect Transistor Silicon P Channel MOS Type|[lib_toshiba](../tree/master/lib_toshiba)|
 |ssm6l61nulf|U?|SSM6L61NU,LF|2 MOSFET in one package. 1 NMOS and one PMOS.|[lib_toshiba](../tree/master/lib_toshiba)|
+|tlp182|U?|tlp182|TLP182 low AC input type photocoupler |[lib_toshiba](../tree/master/lib_toshiba)|
+|tlp3905|U?|TLP3905|TLP3905 Photovoltaic optocoupler|[lib_toshiba](../tree/master/lib_toshiba)|
   
 
 ## lib_vishay
@@ -2720,6 +2726,7 @@ Contents
 |diode_dual_ca|D?|BAS40-4|Diode dual series|[lib_actives](../tree/master/lib_actives)|
 |diode_dual_cc|D?|BAS40-5|Diode Common Cathode|[lib_actives](../tree/master/lib_actives)|
 |diode_dual_ca|D?|BAS40-6|Diode Common Anode|[lib_actives](../tree/master/lib_actives)|
+|diode_dual_ca|D?|BAV199|Low-leakage double diode|[lib_nxp](../tree/master/lib_nxp)|
 |bno055|U?|BNO055|Intelligent 9-axis absolute orientation sensor|[lib_bosch](../tree/master/lib_bosch)|
 |bq24715|U?|BQ24715|2-3 Cell NVDC-1 Battery Charger Controller with Ultra-Fast Transient Response and High Light-Load Efficiency|[lib_ti](../tree/master/lib_ti)|
 |bq25703a|U?|BQ25703A|I2C Multi-Chemistry Battery Buck-Boost Charge Controller With System Power Monitor and Processor Hot Monitor|[lib_ti](../tree/master/lib_ti)|
@@ -2879,6 +2886,7 @@ Contents
 |sir158dp|Q?|SiR158DP|N-Channel 30 V (D-S) MOSFET|[lib_vishay](../tree/master/lib_vishay)|
 |tca9543a|U?|TCA9543A|Low Voltage 2-Channel I2C Bus Switch With Interrupt Logic And Reset|[lib_ti](../tree/master/lib_ti)|
 |tle493d-w2b6|U?|TLE493-W2B6|Low Power 3D Hall Sensor with I2C Interface and Wake Up Function|[lib_infineon](../tree/master/lib_infineon)|
+|tlp3905|U?|TLP3905|TLP3905 Photovoltaic optocoupler|[lib_toshiba](../tree/master/lib_toshiba)|
 |tlv740xxpdbvr|U?|TLV740xxPDBVR|300-mA, Low-Dropout Regulator With Foldback Current Limit|[lib_ti](../tree/master/lib_ti)|
 |tmp464rgt|U?|TMP464|High-Accuracy 5-Channel (4-Remote and 1-Local) Temperature Sensor|[lib_ti](../tree/master/lib_ti)|
 |tmp512|U?|TMP512|Temperature and Power Supply System Monitors|[lib_ti](../tree/master/lib_ti)|
@@ -2902,4 +2910,5 @@ Contents
 |ice40up5k-wlscp30|U?|iCE40UP5K-UWG30|iCE40 UltraPlus family from Lattice Semiconductor is an ultra-low power FPGA and sensor manager.|[lib_lattice](../tree/master/lib_lattice)|
 |mpcie_edge_conn|J?|mini PCIe||[lib_edgeconnectors](../tree/master/lib_edgeconnectors)|
 |stm32f723iek6|U?|stm32f723iek6||[lib_st](../tree/master/lib_st)|
+|tlp182|U?|tlp182|TLP182 low AC input type photocoupler |[lib_toshiba](../tree/master/lib_toshiba)|
 |tps56120x|U?|tps56120x|4.5-V to 17-V Input, 1-A Synchronous  Step-Down  Voltage  Regulator  in 6-Pin  SOT-23|[lib_ti](../tree/master/lib_ti)|
