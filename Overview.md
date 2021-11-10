@@ -48,6 +48,7 @@ Contents
 	* [lib_analog](#lib_analog)
 	* [lib_bosch](#lib_bosch)
 	* [lib_bourns](#lib_bourns)
+	* [lib_caddock](#lib_caddock)
 	* [lib_coilcraft](#lib_coilcraft)
 	* [lib_connectors](#lib_connectors)
 	* [lib_cree](#lib_cree)
@@ -438,6 +439,7 @@ Contents
 | :---: | :---: | :---: | :---: | :---: |
 |lt5400-1|RN?|LT5400-1|Quad Matched Resistor Network|[lib_analog](../tree/master/lib_analog)|
 |res_array4|RN?|*|Resistor network|[lib_passives](../tree/master/lib_passives)|
+|usvd2-b10m-xxx-02|RN?|USVD2-B10M-010-02|USVD Ultra-Precision Voltage Dividers|[lib_caddock](../tree/master/lib_caddock)|
   
 
 ## S?
@@ -944,6 +946,7 @@ Contents
 |ad8676xrz|U?|AD8676xRZ|Ultraprecision, 36 V, 2.8 nV/vHz Dual Rail-to-Rail Output Op Amp|[lib_analog](../tree/master/lib_analog)|
 |adf4158|U?|ADF4158|Direct Modulation/Waveform Generating, 6.1 GHz, Fractional-N Frequency Synthesizer|[lib_analog](../tree/master/lib_analog)|
 |adf4159|U?|ADF4159|Direct Modulation/Fast Waveform Generating, 13 GHz, Fractional-N Frequency Synthesizer|[lib_analog](../tree/master/lib_analog)|
+|adg1413|U?|ADG1413|1.5 O On Resistance, �15 V/+12 V/�5 V, iCMOS, Quad SPST Switches|[lib_analog](../tree/master/lib_analog)|
 |adg5213|U?|ADG5213|High Voltage Latch-Up Proof, Quad SPST Switches|[lib_analog](../tree/master/lib_analog)|
 |adr1399|U?|ADR1399|Oven-Compensated, Buried Zener, 7.05 V Voltage Reference|[lib_analog](../tree/master/lib_analog)|
 |ap22811a|U?|AP22811A|SINGLE CHANNEL POWER DISTRIBUTION LOAD SWITCH|[lib_diodesinc](../tree/master/lib_diodesinc)|
@@ -1129,6 +1132,7 @@ Contents
 |ad8676xrz|U?|AD8676xRZ|Ultraprecision, 36 V, 2.8 nV/vHz Dual Rail-to-Rail Output Op Amp|[lib_analog](../tree/master/lib_analog)|
 |adf4158|U?|ADF4158|Direct Modulation/Waveform Generating, 6.1 GHz, Fractional-N Frequency Synthesizer|[lib_analog](../tree/master/lib_analog)|
 |adf4159|U?|ADF4159|Direct Modulation/Fast Waveform Generating, 13 GHz, Fractional-N Frequency Synthesizer|[lib_analog](../tree/master/lib_analog)|
+|adg1413|U?|ADG1413|1.5 O On Resistance, �15 V/+12 V/�5 V, iCMOS, Quad SPST Switches|[lib_analog](../tree/master/lib_analog)|
 |adg5213|U?|ADG5213|High Voltage Latch-Up Proof, Quad SPST Switches|[lib_analog](../tree/master/lib_analog)|
 |adr1399|U?|ADR1399|Oven-Compensated, Buried Zener, 7.05 V Voltage Reference|[lib_analog](../tree/master/lib_analog)|
 |lm399ah|U?|LM399AH|Precision Reference|[lib_analog](../tree/master/lib_analog)|
@@ -1164,6 +1168,14 @@ Contents
 |srn8040ta|L?|SRN8040TA-4R7|Semi-shielded Power Inductors|[lib_bourns](../tree/master/lib_bourns)|
 |srr1260|L?|SRR1260||[lib_bourns](../tree/master/lib_bourns)|
 |srr4028|L?|SRR4028||[lib_bourns](../tree/master/lib_bourns)|
+  
+
+## lib_caddock
+  
+
+|id|designator|Comment|description|library|
+| :---: | :---: | :---: | :---: | :---: |
+|usvd2-b10m-xxx-02|RN?|USVD2-B10M-010-02|USVD Ultra-Precision Voltage Dividers|[lib_caddock](../tree/master/lib_caddock)|
   
 
 ## lib_coilcraft
@@ -2719,6 +2731,7 @@ Contents
 |ad8676xrz|U?|AD8676xRZ|Ultraprecision, 36 V, 2.8 nV/vHz Dual Rail-to-Rail Output Op Amp|[lib_analog](../tree/master/lib_analog)|
 |adf4158|U?|ADF4158|Direct Modulation/Waveform Generating, 6.1 GHz, Fractional-N Frequency Synthesizer|[lib_analog](../tree/master/lib_analog)|
 |adf4159|U?|ADF4159|Direct Modulation/Fast Waveform Generating, 13 GHz, Fractional-N Frequency Synthesizer|[lib_analog](../tree/master/lib_analog)|
+|adg1413|U?|ADG1413|1.5 O On Resistance, �15 V/+12 V/�5 V, iCMOS, Quad SPST Switches|[lib_analog](../tree/master/lib_analog)|
 |adg5213|U?|ADG5213|High Voltage Latch-Up Proof, Quad SPST Switches|[lib_analog](../tree/master/lib_analog)|
 |adr1399|U?|ADR1399|Oven-Compensated, Buried Zener, 7.05 V Voltage Reference|[lib_analog](../tree/master/lib_analog)|
 |ap22811a|U?|AP22811A|SINGLE CHANNEL POWER DISTRIBUTION LOAD SWITCH|[lib_diodesinc](../tree/master/lib_diodesinc)|
@@ -2903,6 +2916,7 @@ Contents
 |tps65130|U?|TPS65130|TPS6513x Positive and Negative Output DC-DC Converter|[lib_ti](../tree/master/lib_ti)|
 |txb0104rgy|U?|TXB0104RGY|4-Bit Bidirectional Voltage-level Translator With Automatic Direction Sensing|[lib_ti](../tree/master/lib_ti)|
 |txb0104rutr|U?|TXB0104RUTR|4-Bit Bidirectional Voltage-level Translator With Automatic Direction Sensing|[lib_ti](../tree/master/lib_ti)|
+|usvd2-b10m-xxx-02|RN?|USVD2-B10M-010-02|USVD Ultra-Precision Voltage Dividers|[lib_caddock](../tree/master/lib_caddock)|
 |led_irr_ind|D?|VSMD66694|Dual Individual Infrared+red LED|[lib_actives](../tree/master/lib_actives)|
 |xmlctw|D?|XMLCTW||[lib_cree](../tree/master/lib_cree)|
 |xt60pt-m|P?|XT60PT-M||[lib_amass](../tree/master/lib_amass)|
