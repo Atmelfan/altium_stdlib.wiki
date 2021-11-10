@@ -944,6 +944,7 @@ Contents
 |adf4158|U?|ADF4158|Direct Modulation/Waveform Generating, 6.1 GHz, Fractional-N Frequency Synthesizer|[lib_analog](../tree/master/lib_analog)|
 |adf4159|U?|ADF4159|Direct Modulation/Fast Waveform Generating, 13 GHz, Fractional-N Frequency Synthesizer|[lib_analog](../tree/master/lib_analog)|
 |adg5213|U?|ADG5213|High Voltage Latch-Up Proof, Quad SPST Switches|[lib_analog](../tree/master/lib_analog)|
+|adr1399|U?|ADR1399|Oven-Compensated, Buried Zener, 7.05 V Voltage Reference|[lib_analog](../tree/master/lib_analog)|
 |ap22811a|U?|AP22811A|SINGLE CHANNEL POWER DISTRIBUTION LOAD SWITCH|[lib_diodesinc](../tree/master/lib_diodesinc)|
 |bno055|U?|BNO055|Intelligent 9-axis absolute orientation sensor|[lib_bosch](../tree/master/lib_bosch)|
 |bq24715|U?|BQ24715|2-3 Cell NVDC-1 Battery Charger Controller with Ultra-Fast Transient Response and High Light-Load Efficiency|[lib_ti](../tree/master/lib_ti)|
@@ -977,6 +978,7 @@ Contents
 |lm73100rpw|U?|LM73100RPW|2.7 - 23 V, 5.5 A Integrated Ideal Diode with Input Reverse Polarity and Overvoltage Protection|[lib_ti](../tree/master/lib_ti)|
 |lmg1205|U?|LMG1205|80-V, 1.2-A to 5-A, Half Bridge GaN Driver with Integrated Bootstrap Diode|[lib_ti](../tree/master/lib_ti)|
 |lsm6dsmtr|U?|LSM6DSMTR|6DOF IMU acc+gyro|[lib_st](../tree/master/lib_st)|
+|lt1012a|U?|LT1012|Picoamp Input Current, Microvolt Offset, Low Noise Op Amp|[lib_analog](../tree/master/lib_analog)|
 |lt3015xmse|U?|LT3015xMSE|1.5A, Low Noise, Negative Linear Regulator with Precision Current Limit|[lib_analog](../tree/master/lib_analog)|
 |lt3045-1|U?|LT3045-1|20V, 500mA, Ultralow Noise, Ultrahigh PSRR Linear Regulator with VIOC Control|[lib_analog](../tree/master/lib_analog)|
 |lt3086xfe|U?|LT3086xFE|40V, 2.1A Low Dropout Adjustable Linear Regulator with Monitoring and Cable Drop Compensation|[lib_analog](../tree/master/lib_analog)|
@@ -990,6 +992,7 @@ Contents
 |ltc4370xms|U?|LTC4370xMS|Two-Supply Diode-OR Current Balancing Controller|[lib_analog](../tree/master/lib_analog)|
 |ltc4421xuhe|U?|LTC4421xUHE|High Power Prioritized PowerPath Controller|[lib_analog](../tree/master/lib_analog)|
 |ltc6362xms8|U?|LTC6362xMS8|Precision, Low Power Rail-to-Rail Input/Output Differential Op Amp/SAR ADC Driver|[lib_analog](../tree/master/lib_analog)|
+|ltc6363|U?|LTC6363|Precision, Low Power Differential Amplifier/ADC Driver Family|[lib_analog](../tree/master/lib_analog)|
 |ltc7800|U?|LTC7800|Low IQ, 60V, High Frequency Synchronous Step-Down Controller|[lib_lineartech](../tree/master/lib_lineartech)|
 |max98357xxte|U?|MAX98357AETE|Tiny, Low-Cost, PCM Class D Amplifier with Class AB Performance|[lib_maxim](../tree/master/lib_maxim)|
 |mcp6v61|U?|MCP6V61|80 �A, 1 MHz Zero-Drift Op Amps|[lib_microchip](../tree/master/lib_microchip)|
@@ -1124,7 +1127,9 @@ Contents
 |adf4158|U?|ADF4158|Direct Modulation/Waveform Generating, 6.1 GHz, Fractional-N Frequency Synthesizer|[lib_analog](../tree/master/lib_analog)|
 |adf4159|U?|ADF4159|Direct Modulation/Fast Waveform Generating, 13 GHz, Fractional-N Frequency Synthesizer|[lib_analog](../tree/master/lib_analog)|
 |adg5213|U?|ADG5213|High Voltage Latch-Up Proof, Quad SPST Switches|[lib_analog](../tree/master/lib_analog)|
+|adr1399|U?|ADR1399|Oven-Compensated, Buried Zener, 7.05 V Voltage Reference|[lib_analog](../tree/master/lib_analog)|
 |lm399ah|U?|LM399AH|Precision Reference|[lib_analog](../tree/master/lib_analog)|
+|lt1012a|U?|LT1012|Picoamp Input Current, Microvolt Offset, Low Noise Op Amp|[lib_analog](../tree/master/lib_analog)|
 |lt3015xmse|U?|LT3015xMSE|1.5A, Low Noise, Negative Linear Regulator with Precision Current Limit|[lib_analog](../tree/master/lib_analog)|
 |lt3045-1|U?|LT3045-1|20V, 500mA, Ultralow Noise, Ultrahigh PSRR Linear Regulator with VIOC Control|[lib_analog](../tree/master/lib_analog)|
 |lt3086xfe|U?|LT3086xFE|40V, 2.1A Low Dropout Adjustable Linear Regulator with Monitoring and Cable Drop Compensation|[lib_analog](../tree/master/lib_analog)|
@@ -1136,6 +1141,7 @@ Contents
 |ltc4370xms|U?|LTC4370xMS|Two-Supply Diode-OR Current Balancing Controller|[lib_analog](../tree/master/lib_analog)|
 |ltc4421xuhe|U?|LTC4421xUHE|High Power Prioritized PowerPath Controller|[lib_analog](../tree/master/lib_analog)|
 |ltc6362xms8|U?|LTC6362xMS8|Precision, Low Power Rail-to-Rail Input/Output Differential Op Amp/SAR ADC Driver|[lib_analog](../tree/master/lib_analog)|
+|ltc6363|U?|LTC6363|Precision, Low Power Differential Amplifier/ADC Driver Family|[lib_analog](../tree/master/lib_analog)|
 |ssm2212|Q?|SSM2212|Audio, Dual-Matched NPN Transistor|[lib_analog](../tree/master/lib_analog)|
   
 
@@ -2708,6 +2714,7 @@ Contents
 |adf4158|U?|ADF4158|Direct Modulation/Waveform Generating, 6.1 GHz, Fractional-N Frequency Synthesizer|[lib_analog](../tree/master/lib_analog)|
 |adf4159|U?|ADF4159|Direct Modulation/Fast Waveform Generating, 13 GHz, Fractional-N Frequency Synthesizer|[lib_analog](../tree/master/lib_analog)|
 |adg5213|U?|ADG5213|High Voltage Latch-Up Proof, Quad SPST Switches|[lib_analog](../tree/master/lib_analog)|
+|adr1399|U?|ADR1399|Oven-Compensated, Buried Zener, 7.05 V Voltage Reference|[lib_analog](../tree/master/lib_analog)|
 |ap22811a|U?|AP22811A|SINGLE CHANNEL POWER DISTRIBUTION LOAD SWITCH|[lib_diodesinc](../tree/master/lib_diodesinc)|
 |diode_dual_ca|D?|BAS40-4|Schottky diode dual series|[lib_actives](../tree/master/lib_actives)|
 |diode_dual_ca|D?|BAS40-4|Diode dual series|[lib_actives](../tree/master/lib_actives)|
@@ -2791,6 +2798,7 @@ Contents
 |lsk389|Q?|LSK389A|Ultra Low Noise Monolithic Dual N-Channel JFET Amplifier|[lib_linearsystems](../tree/master/lib_linearsystems)|
 |lsk489|Q?|LSK489A|LOW NOISE LOW CAPACITANCE MONOLITHIC DUAL N-CHANNEL JFET AMPLIFIER|[lib_linearsystems](../tree/master/lib_linearsystems)|
 |lsm6dsmtr|U?|LSM6DSMTR|6DOF IMU acc+gyro|[lib_st](../tree/master/lib_st)|
+|lt1012a|U?|LT1012|Picoamp Input Current, Microvolt Offset, Low Noise Op Amp|[lib_analog](../tree/master/lib_analog)|
 |lt3015xmse|U?|LT3015xMSE|1.5A, Low Noise, Negative Linear Regulator with Precision Current Limit|[lib_analog](../tree/master/lib_analog)|
 |lt3045-1|U?|LT3045-1|20V, 500mA, Ultralow Noise, Ultrahigh PSRR Linear Regulator with VIOC Control|[lib_analog](../tree/master/lib_analog)|
 |lt3086xfe|U?|LT3086xFE|40V, 2.1A Low Dropout Adjustable Linear Regulator with Monitoring and Cable Drop Compensation|[lib_analog](../tree/master/lib_analog)|
@@ -2805,6 +2813,7 @@ Contents
 |ltc4370xms|U?|LTC4370xMS|Two-Supply Diode-OR Current Balancing Controller|[lib_analog](../tree/master/lib_analog)|
 |ltc4421xuhe|U?|LTC4421xUHE|High Power Prioritized PowerPath Controller|[lib_analog](../tree/master/lib_analog)|
 |ltc6362xms8|U?|LTC6362xMS8|Precision, Low Power Rail-to-Rail Input/Output Differential Op Amp/SAR ADC Driver|[lib_analog](../tree/master/lib_analog)|
+|ltc6363|U?|LTC6363|Precision, Low Power Differential Amplifier/ADC Driver Family|[lib_analog](../tree/master/lib_analog)|
 |ltc7800|U?|LTC7800|Low IQ, 60V, High Frequency Synchronous Step-Down Controller|[lib_lineartech](../tree/master/lib_lineartech)|
 |1|MP?|M2.5x6.5mm|WA-SMSI SMT Steel Spacer, M2.5 Thread Internal, OD 5.1mm, M2.5x6.5mm|[lib_nvidia](../tree/master/lib_nvidia)|
 |mounting_hole|MH?|M3|Mounting hole|[lib_mechanical](../tree/master/lib_mechanical)|
